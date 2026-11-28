@@ -60,6 +60,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .reflect{font-family:var(--display);font-weight:800;font-size:clamp(30px,6.4vw,76px);line-height:.92;letter-spacing:-.03em;transform:scaleY(-1);opacity:.14;height:.42em;overflow:hidden;margin-top:-.08em;user-select:none;pointer-events:none;
   -webkit-mask-image:linear-gradient(to top,#000 0%,transparent 90%);mask-image:linear-gradient(to top,#000 0%,transparent 90%);display:flex;align-items:flex-end}
 .reflect span{display:block}
+.tagline{font-family:var(--display);font-weight:600;font-size:clamp(18px,2.6vw,28px);line-height:1.2;letter-spacing:-.01em;color:var(--on-ink);margin:4px 0 10px;max-width:40ch}
 .tagrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.8}
 nav.sections{display:flex;gap:4px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);padding-block:6px}
 nav.sections a{color:var(--on-ink);text-decoration:none;font-family:var(--display);font-weight:600;font-size:15px;padding:8px 12px;border-radius:3px}
@@ -241,7 +242,8 @@ nav.sections a.satnav[aria-current="page"]{background:var(--sat);color:var(--sat
       <a class="logo" href="/#home" aria-label="AI Reporting on AI Reporting, front page"><span class="ai">AI</span> Reporting on <span class="ai2">AI</span> Reporting</a>
       <div class="reflect" aria-hidden="true"><span>AI Reporting on AI Reporting</span></div>
     </div>
-    <div class="tagrow"><span>Machines writing about people writing about machines</span><span id="today">Archive</span></div>
+    <p class="tagline">Machines writing about people writing about machines.</p>
+    <div class="tagrow"><span>A live AI experiment</span><span id="today">Archive</span></div>
     <nav class="sections" aria-label="Sections">
       <a href="/#home">Front page</a>
       <a href="/#trends">Trends</a>
