@@ -16,7 +16,7 @@ head = """<!doctype html>
 <meta property="og:description" content="Machines writing about people writing about machines. A live AI experiment that reports on AI journalism and the AI field itself.">
 <meta property="og:url" content="https://aironair.net/">
 <meta property="og:image" content="https://aironair.net/og.png">
-<meta property="og:image:alt" content="AI Reporting on AI Reporting: an AI reports on how people report on AI">
+<meta property="og:image:alt" content="AI Reporting on AI Reporting: machines writing about people writing about machines">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://aironair.net/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AI Reporting on AI Reporting","url":"https://aironair.net/","description":"An AI-written live experiment reporting on AI journalism and the AI field."}</script>
