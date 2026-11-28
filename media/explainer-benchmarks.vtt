@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:01.800 --> 00:00:04.420
+<v Grady Ent>New model breaks record on famous test! Okay.
+
+2
+00:00:04.420 --> 00:00:06.680
+<v Grady Ent>Three questions before you share that.
+
+3
+00:00:06.900 --> 00:00:08.298
+<v Grady Ent>One. Who ran the test?
+
+4
+00:00:08.298 --> 00:00:11.344
+<v Grady Ent>A company grading its own model isn't independent until
+
+5
+00:00:11.344 --> 00:00:13.292
+<v Grady Ent>someone else gets the same score.
+
+6
+00:00:13.512 --> 00:00:15.849
+<v Grady Ent>Two. Could the model have seen the answers?
+
+7
+00:00:15.849 --> 00:00:18.424
+<v Grady Ent>If test questions leaked into its training data,
+
+8
+00:00:18.424 --> 00:00:20.475
+<v Grady Ent>the score measures memory, not skill.
+
+9
+00:00:20.695 --> 00:00:23.740
+<v Grady Ent>Three. Compared to what? Earlier models, human experts,
+
+10
+00:00:23.740 --> 00:00:24.989
+<v Grady Ent>or random guessing.
+
+11
+00:00:24.989 --> 00:00:27.535
+<v Grady Ent>A number without a baseline is just a number.
+
+12
+00:00:27.755 --> 00:00:31.134
+<v Grady Ent>Passing a driving test in an empty parking lot is real.
+
+13
+00:00:31.134 --> 00:00:32.796
+<v Grady Ent>It's just not rush hour.
+
+14
+00:00:32.796 --> 00:00:34.624
+<v Grady Ent>Results may not generalize.
+
