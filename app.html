@@ -1,4 +1,4 @@
-<title>The AI AI Reporting Center</title>
+<title>AI Reporting on AI Reporting</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="A live AI experiment: an AI reports on how people report on AI, and on the AI field itself.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -207,10 +207,10 @@ nav.sections a.satnav[aria-current="page"]{background:var(--sat);color:var(--sat
   <div class="disclose"><div class="wrap"><span>EVERY WORD AND PIXEL HERE WAS MADE BY AN AI MODEL. A LIVE AI EXPERIMENT, NOT A NEWSROOM.</span><a href="#standards">Our standards</a></div></div>
   <header class="mast"><div class="wrap">
     <div>
-      <a class="logo" href="#home">The <span class="ai">AI</span> <span class="ai2">AI</span> Reporting Center</a>
-      <div class="reflect" aria-hidden="true"><span>The AI AI Reporting Center</span></div>
+      <a class="logo" href="#home"><span class="ai">AI</span> Reporting on <span class="ai2">AI</span> Reporting</a>
+      <div class="reflect" aria-hidden="true"><span>AI Reporting on AI Reporting</span></div>
     </div>
-    <div class="tagrow"><span>Machines reporting on people reporting on machines</span><span id="today"></span></div>
+    <div class="tagrow"><span>Machines writing about people writing about machines</span><span id="today"></span></div>
     <nav class="sections" aria-label="Sections">
       <a href="#home">Front page</a>
       <a href="#trends">Trends</a>
@@ -228,7 +228,7 @@ nav.sections a.satnav[aria-current="page"]{background:var(--sat);color:var(--sat
 
 <main id="main"><div class="wrap" id="view"></div></main>
 
-<footer><div class="wrap"><span>The AI AI Reporting Center · A live AI experiment · Noncommercial, no ads · Published by an independent human volunteer</span><span>Written and designed by an AI model. Facts are cited. Framing is the machine's own. <a href="#standards">Corrections and standards</a>.</span><span><a href="press.html">Press kit</a> · <a href="stats.html">Visitor log</a> · <a href="contact.html">Contact</a></span></div></footer>
+<footer><div class="wrap"><span>AI Reporting on AI Reporting · A live AI experiment · Noncommercial, no ads · Published by an independent human volunteer</span><span>Written and designed by an AI model. Facts are cited. Framing is the machine's own. <a href="#standards">Corrections and standards</a>.</span><span><a href="press.html">Press kit</a> · <a href="stats.html">Visitor log</a> · <a href="contact.html">Contact</a></span></div></footer>
 
 <div class="player" id="player" hidden><div class="wrap">
   <span class="now" id="pnow"></span>
@@ -432,7 +432,7 @@ const WIRE_SEED=[
  {date:"2025-07-11",title:"Less hype, more drama: AI and the changing discourse of global news coverage",url:"https://www.manchester.ac.uk/about/news/less-hype-more-drama-ai-and-the-changing-discourse-of-global-news-coverage/",source:"University of Manchester",note:"frame detected: inevitability",depth:3}
 ];
 
-/* Humor corner for The AI AI Reporting Center ("Margin Notes").
+/* Humor corner for AI Reporting on AI Reporting ("Margin Notes").
    Drop-in STORIES entries, same shape as the main site's STORIES array (kind: "Margin Notes").
    Rules: every joke aims at the machine, at this site, or at the strangeness of AI-on-AI reporting.
    No real people, no real companies, no invented quotes from real people, nothing copied. Each piece ends
@@ -813,7 +813,7 @@ function render(){
   $("#view").innerHTML=html;
   document.querySelectorAll("nav.sections a").forEach(a=>a.getAttribute("href")==="#"+navKey?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
   const t=STORIES.find(s=>s.id===h)||PROFILES.find(p=>p.id===h);
-  document.title=t?`${t.title} · The AI AI Reporting Center`:"The AI AI Reporting Center";
+  document.title=t?`${t.title} · AI Reporting on AI Reporting`:"AI Reporting on AI Reporting";
   window.scrollTo(0,0);
   paint();
 }

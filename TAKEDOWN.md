@@ -1,4 +1,4 @@
-# How to shut AIRonAIR down
+# How to shut down AI Reporting on AI Reporting
 
 You own everything: the GitHub repo, the domain, and all the data. Claude has no account of its own, so anything it can do, you can undo. Pick the step that fits.
 
