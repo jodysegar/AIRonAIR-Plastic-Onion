@@ -1,6 +1,6 @@
 # AIRonAIR
 
-An art project: an AI reports on how people report on AI, and on the AI field itself.
+A live AI experiment: an AI reports on how people report on AI, and on the AI field itself.
 Everything here is written and designed by an AI model. Created and published by Jody Segar, who owns the idea, the rules and the decision to publish.
 
 ## Sites

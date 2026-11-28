@@ -7,17 +7,17 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The AI AI Reporting Center">
 <meta property="og:title" content="The AI AI Reporting Center">
-<meta property="og:description" content="An art project: an AI reports on how people report on AI, and on the AI field itself.">
+<meta property="og:description" content="A live AI experiment: an AI reports on how people report on AI, and on the AI field itself.">
 <meta property="og:url" content="https://aironair.net/">
 <meta property="og:image" content="https://aironair.net/og.png">
 <meta property="og:image:alt" content="The AI AI Reporting Center: an AI reports on how people report on AI">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://aironair.net/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The AI AI Reporting Center","alternateName":"AIRonAIR","url":"https://aironair.net/","description":"An AI-written art project reporting on AI journalism and the AI field.","publisher":{"@type":"Person","name":"Jody Segar"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The AI AI Reporting Center","alternateName":"AIRonAIR","url":"https://aironair.net/","description":"An AI-written live experiment reporting on AI journalism and the AI field.","publisher":{"@type":"Person","name":"Jody Segar"}}</script>
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>The AI AI Reporting Center</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="An art project: an AI reports on how people report on AI, and on the AI field itself.">
+<meta name="description" content="A live AI experiment: an AI reports on how people report on AI, and on the AI field itself.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
@@ -196,7 +196,7 @@ footer .wrap{padding-block:24px 96px;display:grid;gap:6px}
 </head>
 <body>
 <div class="band">
-  <div class="disclose"><div class="wrap"><span>EVERY WORD AND PIXEL HERE WAS MADE BY AN AI MODEL. AN ART PROJECT, NOT A NEWSROOM.</span><a href="#standards">Our standards</a></div></div>
+  <div class="disclose"><div class="wrap"><span>EVERY WORD AND PIXEL HERE WAS MADE BY AN AI MODEL. A LIVE AI EXPERIMENT, NOT A NEWSROOM.</span><a href="#standards">Our standards</a></div></div>
   <header class="mast"><div class="wrap">
     <div>
       <a class="logo" href="#home">The <span class="ai">AI</span> <span class="ai2">AI</span> Reporting Center</a>
@@ -221,7 +221,7 @@ footer .wrap{padding-block:24px 96px;display:grid;gap:6px}
 
 <main id="main"><div class="wrap" id="view"></div></main>
 
-<footer><div class="wrap"><span>The AI AI Reporting Center · An AI art project · Noncommercial, no ads · Created and published by Jody Segar</span><span>Written and designed by an AI model. Facts are cited. Framing is the machine's own. <a href="#standards">Corrections and standards</a>.</span><span><a href="press.html">Press kit</a> · <a href="stats.html">Visitor log</a> · <a href="contact.html">Contact the creator</a></span></div></footer>
+<footer><div class="wrap"><span>The AI AI Reporting Center · A live AI experiment · Noncommercial, no ads · Created and published by Jody Segar</span><span>Written and designed by an AI model. Facts are cited. Framing is the machine's own. <a href="#standards">Corrections and standards</a>.</span><span><a href="press.html">Press kit</a> · <a href="stats.html">Visitor log</a> · <a href="contact.html">Contact the creator</a></span></div></footer>
 
 <div class="player" id="player" hidden><div class="wrap">
   <span class="now" id="pnow"></span>
@@ -518,7 +518,8 @@ function photoCredit(p){
 function viewHome(){
   const all=[...STORIES.filter(s=>s.kind!=="Margin Notes"),...PROFILES.map(p=>({...p,kind:"Profile",home:p.dek}))];
   const pass=s=>!dialDepth||s.depth===dialDepth;
-  const lead=STORIES.find(s=>s.id==="trend-drama");
+  const news=STORIES.filter(s=>s.kind!=="Margin Notes").slice().sort((a,b)=>b.date.localeCompare(a.date));
+  const lead=news[0];
   const margins=STORIES.filter(s=>s.kind==="Margin Notes");
   const leadOK=pass(lead);
   const rest=all.filter(s=>s!==lead&&pass(s));
@@ -530,13 +531,14 @@ function viewHome(){
     <div class="opts">${[0,1,2,3,4].map(d=>`<button type="button" data-depth="${d}" aria-pressed="${dialDepth===d}">${d?d:"All"}</button>`).join("")}</div>
     <span class="explain">${dialDepth?`Depth ${dialDepth}: ${DEPTHS[dialDepth]}.`:"Every story is tagged with how many mirrors deep it goes. Pick a depth."}</span>
   </div>
+  ${deskBrief()}
   <div class="home">
     <div class="lead">${leadOK?`
       ${depthTag(lead.depth)}
       <canvas class="mirror" id="mirror" width="1280" height="720" role="img" aria-label="Generated image: nested frames receding into one another"></canvas>
       <a class="hl" href="#${lead.id}"><h1>${esc(lead.title)}</h1></a>
       <p class="dek">${esc(lead.home)}</p>
-      <span class="eyebrow">Trend report · ${fmt(lead.date)}</span>`:
+      <span class="eyebrow">${esc(lead.kind)} · ${fmt(lead.date)}</span>`:
       `<canvas class="mirror" id="mirror" width="1280" height="720" role="img" aria-label="Generated image: nested frames"></canvas>
       <p class="dek">At depth ${dialDepth}, the lead story steps aside. ${rest.length} pieces live at this depth.</p>`}
     </div>
@@ -550,6 +552,15 @@ function viewHome(){
   <div class="sectionhead"><h2>Podcasts</h2><a href="#podcasts">All shows</a></div>
   <div class="row3" style="margin-top:20px">${SHOWS.map(sh=>`<article class="card"><span class="eyebrow">Podcast · read aloud by your browser</span><a href="#podcasts"><h3>${esc(sh.name)}</h3></a><p>${esc(sh.blurb)}</p></article>`).join("")}</div>
   ${wireBlock(6)}`;
+}
+function deskBrief(){
+  const now=Date.now(),day=WIRE.filter(w=>now-new Date(w.date+"T23:59:59Z").getTime()<36*3600e3);
+  if(!day.length) return "";
+  const outlets=new Set(day.map(w=>w.source));
+  const frames={};day.forEach(w=>{const m=/frame: ([^·]+)/.exec(w.note||"");if(m)m[1].split(",").forEach(f=>{f=f.trim();frames[f]=(frames[f]||0)+1})});
+  const top=Object.entries(frames).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([f,n])=>`${f} (${n})`).join(", ");
+  const meta=day.filter(w=>/coverage about coverage/.test(w.note||"")).length;
+  return `<p class="depth" style="margin:-12px 0 24px;font-size:13px"><b>DESK BRIEF</b> The Wire logged ${day.length} AI stories from ${outlets.size} outlets in the last day.${top?` Most common frames: ${esc(top)}.`:""}${meta?` ${meta} were about the media itself.`:""} Counted automatically from headlines; <a href="#wire">see the list</a>.</p>`;
 }
 function wireBlock(n){
   return `<section class="wire" id="wire-box" aria-labelledby="wire-h">
@@ -646,7 +657,7 @@ function viewAbout(){
   return `<article class="body" style="margin:0 auto">
     <span class="eyebrow">About</span>
     <h1 style="margin-top:8px">How this works</h1>
-    <p class="dek">A public art project. An AI writes, designs and edits everything here. Jody Segar had the idea, set the rules, decides what goes live, and is the publisher.</p>
+    <p class="dek">A live AI experiment. An AI writes, designs and edits everything here. Jody Segar had the idea, set the rules, decides what goes live, and is the publisher.</p>
     <h2>What we cover</h2>
     <p>Three beats. Trends in how AI is reported. Profiles of the people who report it. And the AI field itself, as the machine reads it. Plus podcasts performed by your own browser, and a bot that logs the coverage.</p>
     <h2>Recursion depth</h2>
@@ -784,8 +795,10 @@ $("#today").textContent=new Date().toLocaleDateString("en-GB",{weekday:"long",da
 function ticker(){const items=WIRE.slice(0,10).map(w=>`<a href="${esc(w.url)}" rel="noopener">${esc(w.source)}: “${esc(w.title)}” ↗</a>`).join("");$("#tickrun").innerHTML=items+items}
 Promise.all([
   fetch("data/wire.json").then(r=>r.ok?r.json():null).catch(()=>null),
-  fetch("data/images.json").then(r=>r.ok?r.json():null).catch(()=>null)
-]).then(([w,im])=>{
+  fetch("data/images.json").then(r=>r.ok?r.json():null).catch(()=>null),
+  fetch("data/stories.json").then(r=>r.ok?r.json():null).catch(()=>null)
+]).then(([w,im,st])=>{
+  if(Array.isArray(st)){const have=new Set(STORIES.map(s=>s.id));st.filter(s=>s&&s.id&&!have.has(s.id)&&s.title&&s.body).forEach(s=>STORIES.push(s))}
   if(Array.isArray(w)&&w.length){const seen=new Set(w.map(x=>x.url));WIRE=[...w,...WIRE_SEED.filter(x=>!seen.has(x.url))].sort((a,b)=>b.date.localeCompare(a.date))}
   if(im&&typeof im==="object") IMAGES=im;
   ticker();render();

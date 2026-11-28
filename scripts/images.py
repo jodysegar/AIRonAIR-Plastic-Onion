@@ -17,7 +17,7 @@ PEOPLE = {  # site profile id -> English Wikipedia title
     "bio-casey-newton": "Casey Newton",
 }
 OK = re.compile(r"^(CC BY(-SA)? [0-9.]+|CC0|Public domain|PD)", re.I)
-UA = {"User-Agent": "AIRonAIR-image-check/1.0 (art project; checks licenses before use)"}
+UA = {"User-Agent": "AIRonAIR-image-check/1.0 (live AI experiment; checks licenses before use)"}
 
 
 def api(base, **params):
