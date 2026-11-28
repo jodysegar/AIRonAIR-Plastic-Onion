@@ -7,7 +7,14 @@ if datetime.datetime.utcnow().hour >= 3:
     sys.exit(0)
 HOST = "aironair.net"
 KEY = "f53c56cb90c8dc085e5d58206fb59d26"
-URLS = [f"https://{HOST}/", f"https://{HOST}/press.html", f"https://{HOST}/stats.html", f"https://{HOST}/contact.html"]
+URLS = [f"https://{HOST}/", f"https://{HOST}/story/", f"https://{HOST}/feed.xml", f"https://{HOST}/press.html", f"https://{HOST}/stats.html", f"https://{HOST}/contact.html"]
+# Add every story page listed in the sitemap, so new pieces get indexed quickly.
+try:
+    import re, pathlib
+    sm = (pathlib.Path(__file__).resolve().parent.parent / "sitemap.xml").read_text()
+    URLS += [u for u in re.findall(r"<loc>([^<]+/story/[^<]+\.html)</loc>", sm) if u not in URLS]
+except Exception:
+    pass
 
 def call(req, label):
     try:

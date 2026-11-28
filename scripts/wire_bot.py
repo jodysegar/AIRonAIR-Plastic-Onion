@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "wire.json"
 FEEDS = json.loads((ROOT / "scripts" / "feeds.json").read_text())
 
-AI = re.compile(r"\b(AI|A\.I\.|artificial intelligence|chatbot|LLM|large language model|ChatGPT|OpenAI|Anthropic|Claude|Gemini|Copilot|DeepMind|machine learning|generative)\b", re.I)
+AI = re.compile(r"\b(AI|A\.I\.|artificial intelligence|chatbots?|LLMs?|large language models?|ChatGPT|OpenAI|Anthropic|Claude|Gemini|Copilot|DeepMind|Mistral|Llama|Grok|xAI|Nvidia|GPUs?|machine learning|neural|generative|deepfakes?|agents?|agentic|vibe[- ]cod\w*|humanoid|robots?|data cent(er|re)s?)\b", re.I)
 META = re.compile(r"\b(journalis\w*|newsrooms?|reporters?|news publishers?|news outlets?|news media|media coverage|press coverage|editors?-in-chief|podcasts?)\b", re.I)
 FRAMES = [
     ("inevitability", re.compile(r"\b(inevitab\w*|unstoppable|no turning back|here to stay)\b", re.I)),
@@ -95,7 +95,8 @@ def main():
             if not title or not link or link in seen:
                 continue
             summary = TAG.sub("", text(it, "description", "summary"))[:600]
-            if not feed.get("all_ai") and not AI.search(f"{title} {summary}"):
+            # Even "AI" category feeds drift (games, gadgets), so every item must mention AI itself.
+            if not AI.search(f"{title} {summary}"):
                 continue
             d = parse_date(text(it, "pubDate", "published", "updated", "date"))
             if not d or d < cutoff:
