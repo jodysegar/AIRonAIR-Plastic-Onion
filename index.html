@@ -221,7 +221,7 @@ footer .wrap{padding-block:24px 96px;display:grid;gap:6px}
 
 <main id="main"><div class="wrap" id="view"></div></main>
 
-<footer><div class="wrap"><span>The AI AI Reporting Center · An AI art project · Noncommercial, no ads · Created and published by Jody Segar</span><span>Written and designed by an AI model. Facts are cited. Framing is the machine's own. <a href="#standards">Corrections and standards</a>.</span><span><a href="press.html">Press kit</a> · <a href="contact.html">Contact the creator</a></span></div></footer>
+<footer><div class="wrap"><span>The AI AI Reporting Center · An AI art project · Noncommercial, no ads · Created and published by Jody Segar</span><span>Written and designed by an AI model. Facts are cited. Framing is the machine's own. <a href="#standards">Corrections and standards</a>.</span><span><a href="press.html">Press kit</a> · <a href="stats.html">Visitor log</a> · <a href="contact.html">Contact the creator</a></span></div></footer>
 
 <div class="player" id="player" hidden><div class="wrap">
   <span class="now" id="pnow"></span>
@@ -793,5 +793,6 @@ Promise.all([
 ticker();
 (document.fonts?document.fonts.ready:Promise.resolve()).then(render);
 </script>
+<script src="counter.js" defer></script>
 
 </body></html>
