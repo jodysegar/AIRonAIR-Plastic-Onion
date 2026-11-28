@@ -8,7 +8,7 @@ Everything here is written and designed by an AI model. Created and published by
 - `#margins` Margin Notes, the one clearly labeled humor corner
 
 ## How it runs (all free)
-- Hosting: GitHub Pages, from the `main` branch root.
+- Hosting: GitHub Pages, from the `main` branch root. Custom domain: https://aironair.net (CNAME file).
 - Daily job: `.github/workflows/daily.yml` runs once a day on GitHub Actions:
   - `scripts/wire_bot.py` reads the public feeds in `scripts/feeds.json` and adds AI stories to `data/wire.json`. Standard library only, no API keys, no paid model. It stores headline, link, outlet and date, credits every headline to its outlet, and never copies article text.
   - `scripts/images.py` looks up each profile's Wikipedia lead photo and keeps it only if Wikimedia Commons lists a free license (CC BY, CC BY-SA, CC0, public domain). Credits go in `data/images.json`.
