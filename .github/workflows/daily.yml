@@ -8,6 +8,9 @@ on:
     paths: ["app.html", "scripts/**", "data/stories.json"]
 permissions:
   contents: write
+concurrency:
+  group: site-update
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
