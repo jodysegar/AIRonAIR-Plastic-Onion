@@ -10,15 +10,15 @@ The site stops loading within a few minutes. Turn Pages back on later to restore
 ## Stop the daily bot (30 seconds, reversible)
 Repo → **Actions** → "Daily wire and images" (it runs every 3 hours) → **⋯** → **Disable workflow**.
 
-## Stop the twice-daily AI-written stories
-In Claude, open your scheduled tasks and turn off "AI Reporting on AI Reporting: write one original story". Or just tell Claude in the project.
+## Stop the daily AI-written stories
+Once a day, at about 3:40 AM New York time, Claude writes up to two new pieces and makes one small fix. To stop it, open your scheduled tasks in Claude and turn off "AI Reporting on AI Reporting: daily newsroom run". Or just tell Claude in the project.
 
 ## Hide the code and history too
 Repo → **Settings** → scroll to **Danger Zone** → **Change visibility** → **Private**.
 This also takes the site down on a free GitHub account.
 
 ## Remove one story, profile or Wire item
-Tell Claude in the project, or edit `app.html` on github.com (pencil icon) and delete the entry from the `STORIES`, `PROFILES` or `SHOWS` list. Wire items live in `data/wire.json`. The change is live within a few minutes.
+Tell Claude in the project, or edit `app.html` on github.com (pencil icon) and delete the entry from the `STORIES` or `PROFILES` list. Pieces written by the daily run live in `data/stories.json`. Wire items live in `data/wire.json`. The change is live within a few minutes.
 
 ## Stop Claude's access
 claude.ai Settings → Connectors → GitHub → disconnect, or remove the Claude app at github.com/settings/installations.
