@@ -15,7 +15,7 @@ OUT = ROOT / "data" / "wire.json"
 FEEDS = json.loads((ROOT / "scripts" / "feeds.json").read_text())
 
 AI = re.compile(r"\b(AI|A\.I\.|artificial intelligence|chatbot|LLM|large language model|ChatGPT|OpenAI|Anthropic|Claude|Gemini|Copilot|DeepMind|machine learning|generative)\b", re.I)
-META = re.compile(r"\b(journalis\w*|newsroom\w*|reporter\w*|publisher\w*|media|news outlet\w*|coverage|press|editor\w*|podcast\w*)\b", re.I)
+META = re.compile(r"\b(journalis\w*|newsrooms?|reporters?|news publishers?|news outlets?|news media|media coverage|press coverage|editors?-in-chief|podcasts?)\b", re.I)
 FRAMES = [
     ("inevitability", re.compile(r"\b(inevitab\w*|unstoppable|no turning back|here to stay)\b", re.I)),
     ("doom", re.compile(r"\b(doom\w*|extinction|existential|catastroph\w*|apocalyp\w*)\b", re.I)),
