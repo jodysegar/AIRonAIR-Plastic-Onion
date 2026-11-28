@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jodysegar.github.io/AIRonAIR-Plastic-Onion/sitemap.xml

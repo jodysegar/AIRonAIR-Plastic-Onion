@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""The Wire bot: reads public RSS/Atom feeds, keeps stories about AI, tags what it notices.
+
+Standard library only, so it runs free on GitHub Actions with no API keys and no paid model.
+It never summarizes an article. It records the headline, link, source and date, plus a short
+machine note built from keyword rules. Notes never mention a journalist by name.
+"""
+import json, re, sys, urllib.request, xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "data" / "wire.json"
+FEEDS = json.loads((ROOT / "scripts" / "feeds.json").read_text())
+
+AI = re.compile(r"\b(AI|A\.I\.|artificial intelligence|chatbot|LLM|large language model|ChatGPT|OpenAI|Anthropic|Claude|Gemini|Copilot|DeepMind|machine learning|generative)\b", re.I)
+META = re.compile(r"\b(journalis\w*|newsroom\w*|reporter\w*|publisher\w*|media|news outlet\w*|coverage|press|editor\w*|podcast\w*)\b", re.I)
+FRAMES = [
+    ("inevitability", re.compile(r"\b(inevitab\w*|unstoppable|no turning back|here to stay)\b", re.I)),
+    ("doom", re.compile(r"\b(doom\w*|extinction|existential|catastroph\w*|apocalyp\w*)\b", re.I)),
+    ("hype", re.compile(r"\b(revolution\w*|game[- ]chang\w*|breakthrough|transform\w*|supercharg\w*)\b", re.I)),
+    ("money", re.compile(r"\b(billion|valuation|funding|IPO|revenue|investors?)\b", re.I)),
+    ("labor", re.compile(r"\b(jobs?|layoffs?|workers?|unions?)\b", re.I)),
+    ("law", re.compile(r"\b(lawsuit|copyright|regulat\w*|court|bill|senate|EU AI Act)\b", re.I)),
+    ("realism", re.compile(r"\b(realis\w*|pragmati\w*)\b", re.I)),
+]
+DISCLOSE = re.compile(r"\b(with the help of an AI|AI[- ]assisted|generated (by|with) AI|drafted with)\b", re.I)
+TAG = re.compile(r"<[^>]+>")
+
+
+def text(el, *names):
+    for n in names:
+        for child in el.iter():
+            if child.tag.split("}")[-1] == n and (child.text or child.attrib.get("href")):
+                return (child.text or child.attrib.get("href") or "").strip()
+    return ""
+
+
+def parse_date(s):
+    if not s:
+        return None
+    try:
+        d = parsedate_to_datetime(s)
+    except Exception:
+        try:
+            d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def note_for(title, summary):
+    blob = f"{title} {summary}"
+    parts, depth = [], 1
+    if META.search(blob):
+        parts.append("coverage about coverage")
+        depth = 2
+    if DISCLOSE.search(blob):
+        parts.append("AI assistance disclosed")
+        depth = max(depth, 3)
+    hits = [name for name, rx in FRAMES if rx.search(blob)]
+    if hits:
+        parts.append("frame: " + ", ".join(hits[:2]))
+    if not parts:
+        parts.append("no frame detected")
+    return " · ".join(parts), depth
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "AIRonAIR-wire-bot/1.0 (art project; reads public feeds once a day)"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read()
+
+
+def main():
+    old = []
+    if OUT.exists():
+        try:
+            old = json.loads(OUT.read_text())
+        except Exception:
+            old = []
+    seen = {w["url"] for w in old}
+    new, cutoff = [], datetime.now(timezone.utc) - timedelta(days=14)
+    for feed in FEEDS:
+        try:
+            root = ET.fromstring(fetch(feed["url"]))
+        except Exception as e:
+            print(f"skip {feed['name']}: {e}", file=sys.stderr)
+            continue
+        items = [el for el in root.iter() if el.tag.split("}")[-1] in ("item", "entry")]
+        for it in items[:40]:
+            title = TAG.sub("", text(it, "title"))
+            link = text(it, "link")
+            if not title or not link or link in seen:
+                continue
+            summary = TAG.sub("", text(it, "description", "summary"))[:600]
+            if not feed.get("all_ai") and not AI.search(f"{title} {summary}"):
+                continue
+            d = parse_date(text(it, "pubDate", "published", "updated", "date"))
+            if not d or d < cutoff:
+                continue
+            note, depth = note_for(title, summary)
+            new.append({"date": d.date().isoformat(), "title": title, "url": link,
+                        "source": feed["name"], "note": note, "depth": depth})
+            seen.add(link)
+    merged = sorted(new + old, key=lambda w: w["date"], reverse=True)[:300]
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(json.dumps(merged, indent=1, ensure_ascii=False))
+    print(f"added {len(new)}, total {len(merged)}")
+
+
+if __name__ == "__main__":
+    main()

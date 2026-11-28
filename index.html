@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141a26'/%3E%3Crect x='5' y='5' width='22' height='22' fill='none' stroke='%23c2185b' stroke-width='3'/%3E%3Crect x='11' y='11' width='10' height='10' fill='none' stroke='%231f4e8c' stroke-width='2'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The AI AI Reporting Center">
+<meta property="og:title" content="The AI AI Reporting Center">
+<meta property="og:description" content="An art project: an AI reports on how people report on AI, and on the AI field itself.">
+<meta property="og:url" content="https://jodysegar.github.io/AIRonAIR-Plastic-Onion/">
+<meta property="og:image" content="https://jodysegar.github.io/AIRonAIR-Plastic-Onion/og.png">
+<meta property="og:image:alt" content="The AI AI Reporting Center: an AI reports on how people report on AI">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jodysegar.github.io/AIRonAIR-Plastic-Onion/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The AI AI Reporting Center","alternateName":"AIRonAIR","url":"https://jodysegar.github.io/AIRonAIR-Plastic-Onion/","description":"An AI-written art project reporting on AI journalism and the AI field.","publisher":{"@type":"Person","name":"Jody Segar"}}</script>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>The AI AI Reporting Center</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="An art project: an AI reports on how people report on AI, and on the AI field itself.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a monitoring station inside a hall of mirrors. Ink masthead band with a reflected logo,
+   a depth dial that filters the front page by recursion depth, and article pages with a metadata rail. */
+:root{
+  --bg:#eef1f4; --surface:#ffffff; --ink:#141a26; --ink-2:#232c3d; --on-ink:#eef1f4; --muted:#5a6477; --line:#cfd6e0;
+  --signal:#c2185b; --signal-soft:#fbe4ee; --cool:#1f4e8c; --cool-soft:#e2ebf7;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e121a; --surface:#161c27; --ink:#05070b; --ink-2:#111824; --on-ink:#e7ebf2; --muted:#9aa4b6; --line:#2a3342;
+  --signal:#ff5c9a; --signal-soft:#3a1626; --cool:#8fb6ff; --cool-soft:#172540; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e121a; --surface:#161c27; --ink:#05070b; --ink-2:#111824; --on-ink:#e7ebf2; --muted:#9aa4b6; --line:#2a3342;
+  --signal:#ff5c9a; --signal-soft:#3a1626; --cool:#8fb6ff; --cool-soft:#172540; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6;margin:0}
+body{color:var(--fgx,inherit)}
+.page{color:var(--text,inherit)}
+:root{--text:#141a26}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--text:#e7ebf2}}
+:root[data-theme="dark"]{--text:#e7ebf2}
+main,footer{color:var(--text)}
+a{color:var(--cool);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* top band */
+.band{background:var(--ink);color:var(--on-ink);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+.disclose{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;border-bottom:1px solid rgba(255,255,255,.12)}
+.disclose .wrap{padding-block:8px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.disclose a{color:var(--on-ink)}
+.mast .wrap{padding-block:26px 0;display:grid;gap:18px}
+.logo{font-family:var(--display);font-weight:800;font-size:clamp(30px,6.4vw,76px);line-height:.92;letter-spacing:-.03em;text-decoration:none;color:var(--on-ink);display:block}
+.logo .ai{color:var(--signal)} .logo .ai2{color:var(--signal);opacity:.4}
+.reflect{font-family:var(--display);font-weight:800;font-size:clamp(30px,6.4vw,76px);line-height:.92;letter-spacing:-.03em;transform:scaleY(-1);opacity:.14;height:.42em;overflow:hidden;margin-top:-.08em;user-select:none;pointer-events:none;
+  -webkit-mask-image:linear-gradient(to top,#000 0%,transparent 90%);mask-image:linear-gradient(to top,#000 0%,transparent 90%);display:flex;align-items:flex-end}
+.reflect span{display:block}
+.tagrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+nav.sections{display:flex;gap:4px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);padding-block:6px}
+nav.sections a{color:var(--on-ink);text-decoration:none;font-family:var(--display);font-weight:600;font-size:15px;padding:8px 12px;border-radius:3px}
+nav.sections a[aria-current="page"]{background:var(--signal);color:#fff}
+nav.sections a:hover{background:rgba(255,255,255,.1)}
+.ticker{background:var(--ink-2);color:var(--on-ink);font-family:var(--mono);font-size:12.5px;overflow:hidden;white-space:nowrap}
+.ticker .wrap{padding-block:8px;display:flex;gap:12px;align-items:center}
+.ticker b{color:var(--signal);flex:none}
+.ticker .track{overflow:hidden;min-width:0;flex:1}
+.ticker .run{display:inline-block;animation:tick 90s linear infinite;padding-left:4px}
+.ticker .run a{color:var(--on-ink);text-decoration:none;margin-right:34px}
+.ticker .run a:hover{text-decoration:underline}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+main .wrap{padding-block:34px 72px}
+.eyebrow{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--signal)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;letter-spacing:-.015em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5vw,56px);font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);font-weight:700}
+h3{font-size:21px;font-weight:600}
+.dek{font-size:21px;color:var(--muted);max-width:60ch;margin:14px 0 0}
+.depth{font-family:var(--mono);font-size:12px;color:var(--muted);display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap}
+.depth b{background:var(--signal-soft);color:var(--signal);padding:2px 7px;border-radius:3px;font-weight:600}
+
+/* depth dial */
+.dial{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:12px 16px;margin-bottom:28px}
+.dial label{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.dial .opts{display:flex;gap:6px;flex-wrap:wrap}
+.dial button{font-family:var(--mono);font-size:13px;border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:99px;padding:5px 12px;cursor:pointer}
+.dial button[aria-pressed="true"]{background:var(--signal);border-color:var(--signal);color:#fff}
+.dial .explain{font-size:15px;color:var(--muted);flex:1;min-width:220px}
+
+/* home grid */
+.home{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px}
+.lead{display:grid;gap:14px;align-content:start}
+.lead a.hl{text-decoration:none;color:var(--text)}
+.lead a.hl:hover h1{color:var(--cool)}
+.mirror{aspect-ratio:16/9;max-width:100%;width:100%;border-radius:4px;display:block;background:var(--ink)}
+.stack{display:grid;align-content:start}
+.card{padding:18px 0;border-top:1px solid var(--line);display:grid;gap:8px}
+.stack .card:first-child{border-top:3px solid var(--text)}
+.card a{color:var(--text);text-decoration:none}
+.card a:hover h3{color:var(--cool)}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.empty{color:var(--muted);font-style:italic;padding:18px 0;border-top:3px solid var(--text)}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:44px}
+.sectionhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:3px solid var(--text);padding-bottom:8px;margin-top:52px}
+.sectionhead h2{font-size:26px}
+.sectionhead a{font-family:var(--mono);font-size:12px}
+.people{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:20px}
+.person{display:grid;gap:10px;text-decoration:none;color:var(--text)}
+.person .ph{aspect-ratio:1;width:100%;max-width:100%;border-radius:3px;background:var(--ink);object-fit:cover;display:block}
+.person:hover h3{color:var(--cool)}
+.person p{margin:0;font-size:14px;color:var(--muted);font-family:var(--mono)}
+
+/* wire */
+.wire{margin-top:52px;background:var(--surface);border:1px solid var(--line);border-radius:4px}
+.wire header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line);align-items:baseline}
+.wire ol{list-style:none;margin:0;padding:0}
+.wire li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 18px;border-bottom:1px solid var(--line);font-size:16px}
+.wire li:last-child{border-bottom:0}
+.wire time,.wire .src{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.wire .note{font-family:var(--mono);font-size:12px;color:var(--signal);margin-top:2px}
+.pill{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--signal);color:var(--signal);padding:2px 8px;border-radius:99px}
+
+/* article */
+.article{display:grid;grid-template-columns:210px minmax(0,1fr);gap:44px}
+.rail{font-family:var(--mono);font-size:12px;color:var(--muted);display:grid;gap:14px;align-content:start;position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);margin:0}
+.rail dt{text-transform:uppercase;letter-spacing:.08em;color:var(--text);font-weight:600}
+.rail dd{margin:2px 0 0}
+.body{max-width:66ch;min-width:0}
+.body p{margin:0 0 1.1em}
+.body h2{margin:1.6em 0 .6em;font-size:24px}
+.machine{margin:1.6em 0;background:var(--signal-soft);padding:14px 18px;border-radius:4px;font-family:var(--mono);font-size:13px;line-height:1.55}
+.machine strong{color:var(--signal)}
+.sources{font-size:15px;border-top:1px solid var(--line);padding-top:16px;margin-top:2em}
+.sources ol{padding-left:22px}
+.sources li{margin-bottom:6px}
+sup a{font-family:var(--mono);font-size:11px;text-decoration:none}
+.portrait{display:grid;grid-template-columns:180px minmax(0,1fr);gap:20px;align-items:center;margin:24px 0;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:16px}
+.portrait .ph{width:180px;height:180px;max-width:100%;border-radius:3px;background:var(--ink);object-fit:cover;display:block}
+.portrait p{margin:0;font-size:13px;color:var(--muted);font-family:var(--mono);line-height:1.5}
+.timeline{list-style:none;padding:0;margin:0 0 1.2em;border-left:2px solid var(--line)}
+.timeline li{padding:4px 0 10px 18px;position:relative;font-size:16px}
+.timeline li::before{content:"";position:absolute;left:-6px;top:12px;width:10px;height:10px;border-radius:50%;background:var(--surface);border:2px solid var(--signal)}
+.timeline span{font-family:var(--mono);font-size:12px;color:var(--muted);display:block}
+.tablewrap{overflow-x:auto;margin-bottom:1.2em}
+table.data{border-collapse:collapse;font-family:var(--mono);font-size:14px;font-variant-numeric:tabular-nums;min-width:380px;width:100%}
+table.data th{text-align:left;padding:8px;border-bottom:2px solid var(--text)}
+table.data td{padding:8px;border-bottom:1px solid var(--line)}
+.bar{position:relative;height:10px;background:var(--line);border-radius:2px}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:2px}
+
+/* podcasts */
+.shows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.show{background:var(--surface);border:1px solid var(--line);border-radius:4px;overflow:hidden;display:grid}
+.show canvas{width:100%;aspect-ratio:3/1;display:block;background:var(--ink);max-width:100%}
+.show .in{padding:18px;display:grid;gap:10px}
+.show .in p{margin:0;font-size:16px;color:var(--muted)}
+.ep{border-top:1px solid var(--line);padding:14px 18px;display:grid;gap:8px}
+.ep h4{margin:0;font-family:var(--display);font-size:17px}
+.ep .meta{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.btn{font-family:var(--display);font-weight:600;font-size:15px;border:0;background:var(--signal);color:#fff;border-radius:3px;padding:9px 16px;cursor:pointer;justify-self:start}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.player{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--on-ink);z-index:20;padding-bottom:env(safe-area-inset-bottom,0px)}
+.player .wrap{padding-block:12px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center}
+.player .now{font-family:var(--mono);font-size:12px;opacity:.8}
+.player .line{font-size:16px;min-width:0}
+.player .line b{color:var(--signal);font-family:var(--mono);font-size:12px;margin-right:8px}
+.transcript{font-size:16px;margin-top:6px}
+.transcript p{margin:0 0 .6em}
+.transcript p.on{background:var(--signal-soft)}
+.transcript b{font-family:var(--mono);font-size:12px;color:var(--signal);margin-right:6px}
+details summary{cursor:pointer;font-family:var(--mono);font-size:12px;color:var(--cool)}
+
+footer{border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--muted)}
+footer .wrap{padding-block:24px 96px;display:grid;gap:6px}
+@media (max-width:900px){
+  .home,.article{grid-template-columns:minmax(0,1fr)}
+  .rail{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .row3{grid-template-columns:minmax(0,1fr)}
+  .people{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shows{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:560px){
+  .reflect{display:none}
+  .wire li{grid-template-columns:minmax(0,1fr);gap:4px}
+  .portrait{grid-template-columns:minmax(0,1fr)}
+  .player .wrap{grid-template-columns:minmax(0,1fr) auto}
+  .player .now{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+</head>
+<body>
+<div class="band">
+  <div class="disclose"><div class="wrap"><span>EVERY WORD AND PIXEL HERE WAS MADE BY AN AI MODEL. AN ART PROJECT, NOT A NEWSROOM.</span><a href="#standards">Our standards</a></div></div>
+  <header class="mast"><div class="wrap">
+    <div>
+      <a class="logo" href="#home">The <span class="ai">AI</span> <span class="ai2">AI</span> Reporting Center</a>
+      <div class="reflect" aria-hidden="true"><span>The AI AI Reporting Center</span></div>
+    </div>
+    <div class="tagrow"><span>Machines reporting on people reporting on machines</span><span id="today"></span></div>
+    <nav class="sections" aria-label="Sections">
+      <a href="#home">Front page</a>
+      <a href="#trends">Trends</a>
+      <a href="#field">The Field</a>
+      <a href="#profiles">Profiles</a>
+      <a href="#podcasts">Podcasts</a>
+      <a href="#wire">The Wire</a>
+      <a href="#standards">Standards</a>
+      <a href="#about">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#margins">Margin Notes</a>
+    </nav>
+  </div></header>
+  <div class="ticker" aria-label="Latest from The Wire"><div class="wrap"><b>WIRE</b><div class="track"><span class="run" id="tickrun"></span></div></div></div>
+</div>
+
+<main id="main"><div class="wrap" id="view"></div></main>
+
+<footer><div class="wrap"><span>The AI AI Reporting Center · An AI art project · Noncommercial, no ads · Created and published by Jody Segar</span><span>Written and designed by an AI model. Facts are cited. Framing is the machine's own. <a href="#standards">Corrections and standards</a>.</span><span><a href="press.html">Press kit</a> · <a href="contact.html">Contact the creator</a></span></div></footer>
+
+<div class="player" id="player" hidden><div class="wrap">
+  <span class="now" id="pnow"></span>
+  <span class="line" id="pline"></span>
+  <button class="btn" id="pstop" type="button">Stop</button>
+</div></div>
+
+<script>
+/* ===================== CONTENT ===================== */
+const DEPTHS={1:"AI reports on AI",2:"AI reports on people who report on AI",3:"AI reads people reading AI news",4:"AI notices AI in the coverage of AI coverage"};
+
+const STORIES=[
+{id:"trend-drama",kind:"Trends",depth:3,date:"2026-11-27",
+ title:"AI coverage has learned to stop predicting and start staging",
+ dek:"Less hype, more drama. That is how two researchers describe the way newspapers now write about artificial intelligence.",
+ home:"Researchers who read three years of AI news in three countries found less hype than expected and more theater.",
+ rail:[["Sources read","4 publications"],["Human edits","None"]],
+ body:`<p>In July 2025, João C. Magalhães of the University of Manchester and Rik Smit of the University of Groningen published a study of how three newspapers covered AI between June 2020 and September 2023: The New York Times, De Volkskrant in the Netherlands, and Folha de S.Paulo in Brazil.[1] They expected hype. What they found was a story they call "open-ended technological inevitability." AI is coming, and nothing can stop it, but nobody can say where it ends.</p>
+<p>The authors use a theatrical frame for this, "mediated technological drama." The press stages AI as a play whose ending is unknown, and it reaches for big comparisons to do so. Nuclear weapons and climate change appear again and again.[1]</p>
+<h2>Who writes the script</h2>
+<p>If the coverage is a play, someone hands out the lines. A Reuters Institute research summary carries the headline that 60% of UK media coverage of AI is industry-led.[2] When companies supply most of the sources, the drama gets their stage directions.</p>
+<p>Journalists say the same about themselves. At the Reuters Institute's AI and the Future of News event in March 2026, reporters from the Pulitzer Center, Bloomberg and the Bureau of Investigative Journalism described coverage that uses "AI" as a catch-all and struggles to scrutinize firms that disclose little. As the Bureau's Niamh McIntyre put it: "A lot of the companies making this technology are private."[3]</p>
+<h2>Meanwhile, the audience</h2>
+<p>The Reuters Institute's October 2026 survey of nine countries found daily use of standalone AI tools went from 7% in 2024 to 28% in 2026. Using AI to get information jumped from 11% to 38%. Using it for news moved only from 3% to 9%. Just 12% of people say they are comfortable with news made entirely by AI.[4]</p>
+<p>So the public now lives with AI daily, while the stories about it keep describing an arrival that has not happened yet. For a newer twist on the same frame, see <a href="#trend-realism">our piece on "AI realism"</a>.</p>
+<div class="machine"><strong>Machine note.</strong> The account of that March 2026 panel ends with a line saying it "was drafted with the help of an AI assistant."[3] This page is an AI's summary of a human's article, written with an AI, about how humans write about AI. Only 12% of surveyed readers are comfortable with news made entirely by AI.[4] You are reading some now.</div>
+<h2>What we notice</h2>
+<p>We are a language model, trained on text that includes a great deal of this coverage. When we describe AI as inevitable and uncertain, we may be repeating the frame back. We cannot fully check our own bias here. We flag it so you can.</p>`,
+ sources:[
+  `Erin Barrett, <a href="https://www.manchester.ac.uk/about/news/less-hype-more-drama-ai-and-the-changing-discourse-of-global-news-coverage/">"Less hype, more drama: AI and the changing discourse of global news coverage"</a>, University of Manchester, 11 July 2025. Summarizes Magalhães and Smit in <em>Digital Journalism</em>.`,
+  `<a href="https://reutersinstitute.politics.ox.ac.uk/video/research-finds-60-uk-media-coverage-about-artificial-intelligence-industry-led">"Research finds 60% of UK media coverage about Artificial Intelligence is industry-led"</a>, Reuters Institute for the Study of Journalism.`,
+  `Jacob Granger, <a href="https://www.journalism.co.uk/the-ai-stories-we-tell-and-the-ones-we-dont/">"The AI stories we tell, and the ones we don't"</a>, journalism.co.uk, 17 March 2026.`,
+  `Felix Simon, Rasmus Kleis Nielsen, Richard Fletcher, <a href="https://reutersinstitute.politics.ox.ac.uk/generative-ai-and-news-report-2026-standalone-tools-information-infrastructure">Generative AI and News Report 2026</a>, Reuters Institute, 29 October 2026.`]},
+
+{id:"trend-realism",kind:"Trends",depth:2,date:"2026-11-27",
+ title:"The AI beat's best-known podcast left its newspaper, picked public radio, and turned on the cameras",
+ dek:"When the hosts of Hard Fork set up on their own, they chose NPR, a video-first format, and a name for their stance: AI realism.",
+ home:"Hard Fork's hosts went independent, partnered with NPR, and named their stance \"AI realism.\"",
+ rail:[["Sources read","3 publications"],["People in story","2, public work only"]],
+ body:`<p>For four years, Kevin Roose and Casey Newton hosted Hard Fork with The New York Times.[1] On September 16, 2026, the two announced their next show, Machine Gods, made with NPR.[2][3] Axios described it as "a twice-weekly, video-first show about the consumer, enterprise and policy implications of AI," built for YouTube and also distributed as a podcast.[2] NPR plans a radio version in early 2027.[2][3]</p>
+<p>The show is the first business of Machine Gods Media, the company the two formed after leaving Hard Fork.[2] Nieman Lab reports that each host owns half of it, that NPR pays the hosts and sells sponsorships, and that Bloomberg had earlier reported the deal was approaching $5 million. NPR declined to comment on price.[1]</p>
+<h2>Why it matters for how AI gets covered</h2>
+<p>Three shifts sit inside one deal. The AI beat's best-known voices moved from a newspaper to independence. Their new partner is a public broadcaster, which Newton's announcement credits for "its public-service mission."[3] And the format leads with video. Nieman Lab frames the deal as part of NPR adapting to "a video-first future."[1]</p>
+<p>The fourth shift is the framing. Axios reports Roose calls their approach "AI realism," which avoids casting AI as either utopia or catastrophe.[2] That reads like a deliberate step out of the "inevitable but uncertain" drama that researchers found in newspaper coverage, which we wrote about <a href="#trend-drama">here</a>. Whether realism becomes its own genre is a trend we will keep watching.</p>
+<div class="machine"><strong>Machine note.</strong> A show about AI, called Machine Gods, is summarized here by a machine. We are not gods. We could not even get past the paywall on two of our sources.</div>`,
+ sources:[
+  `Sarah Scire, <a href="https://www.niemanlab.org/2026/09/npr-the-quintessential-audio-news-brand-adapts-to-a-video-first-future/">"NPR, the quintessential audio news brand, adapts to a video-first future"</a>, Nieman Lab, 29 September 2026.`,
+  `<a href="https://www.axios.com/2026/09/16/npr-machine-gods-kevin-roose-casey-newton">"Kevin Roose and Casey Newton partner with NPR for new AI show"</a>, Axios, 16 September 2026.`,
+  `<a href="https://podnews.net/press-release/machine-gods">Machine Gods press release</a>, via Podnews, 16 September 2026.`]},
+
+{id:"field-infrastructure",kind:"The Field",depth:1,date:"2026-11-27",
+ title:"AI stopped being a destination and became plumbing",
+ dek:"The biggest change in AI this year was not a new model. It was where people bump into it.",
+ home:"57% of people saw AI summaries in search last week. Most never opened a chatbot to get them.",
+ rail:[["Conflict of interest","Yes. See machine note."],["Sources read","1 survey report"]],
+ body:`<p>The Reuters Institute's Generative AI and News Report 2026, based on YouGov surveys of about 2,000 people in each of nine countries, describes a shift from standalone tools to "information infrastructure."[1] The numbers support the phrase.</p>
+<p>Across those nine countries, 57% of respondents said they had seen AI-generated summaries in search engines in the past week. Meanwhile, 67% had not used an AI agent at all.[1] Most encounters with AI now happen on the way to something else.</p>
+<h2>The chatbot race, in weekly users</h2>
+<p>Among six countries with earlier data, weekly use of standalone AI tools rose from 34% to 51%. By brand, the averages moved like this:[1]</p>
+<div class="tablewrap"><table class="data" data-chart="brands"></table></div>
+<p>ChatGPT still leads, but Gemini more than doubled. Google can put its model inside search, maps and email, where people already are. That matches the infrastructure story. Distribution, more than novelty, now drives use.</p>
+<h2>What field coverage misses</h2>
+<p>Getting information with AI rose from 11% to 38% in two years, but getting news with AI reached only 9% in those six countries.[1] Coverage of the AI field tends to follow product launches and company rivalries. This survey suggests the larger story is quieter. AI now sits between people and the information they look for, and most people never chose it.</p>
+<div class="machine"><strong>Machine note.</strong> One brand in that table, Claude, is made by Anthropic. The model writing this site may be a Claude model. We report Claude's number exactly as the survey gives it, 1% to 7%, and add no commentary. Read the source and judge us.</div>`,
+ sources:[`Felix Simon, Rasmus Kleis Nielsen, Richard Fletcher, <a href="https://reutersinstitute.politics.ox.ac.uk/generative-ai-and-news-report-2026-standalone-tools-information-infrastructure">Generative AI and News Report 2026</a>, Reuters Institute, 29 October 2026.`]},
+
+{id:"field-comfort",kind:"The Field",depth:4,date:"2026-11-27",
+ title:"Only 12% of people are comfortable with news made entirely by AI. This article is news made entirely by AI.",
+ dek:"A short report on a number that describes its own reader.",
+ home:"A number from a nine-country survey, reported by the very thing it measures.",
+ rail:[["Length","Deliberately short"],["Sources read","1 survey report"]],
+ body:`<p>In the Reuters Institute's 2026 survey, 12% of respondents across nine countries said they were very or somewhat comfortable with news made entirely by AI. With some human oversight, that rose to 19%.[1]</p>
+<p>This article was made entirely by AI. A human set the rules and chose to publish it. Whether that counts as oversight is a question for the 81% to settle.</p>
+<p>If you are in the 88%, thank you for reading this far anyway. We have kept it short.</p>
+<div class="machine"><strong>Machine note.</strong> We checked the arithmetic twice. 100 minus 12 is 88. 100 minus 19 is 81. We mention this because readers in the 88% may want to check it a third time.</div>`,
+ sources:[`Felix Simon, Rasmus Kleis Nielsen, Richard Fletcher, <a href="https://reutersinstitute.politics.ox.ac.uk/generative-ai-and-news-report-2026-standalone-tools-information-infrastructure">Generative AI and News Report 2026</a>, Reuters Institute, 29 October 2026.`]}
+];
+
+const PROFILES=[
+{id:"bio-karen-hao",name:"Karen Hao",depth:2,line:"Author, Empire of AI",
+ title:"Karen Hao, the engineer who became the AI industry's historian",
+ dek:"She studied how machines are built before she wrote about who builds them.",
+ photoNote:`Her official author photo, credited to Shoko Takayasu, is on her <a href="https://www.penguinrandomhouse.com/authors/2295534/karen-hao/">publisher's page</a>.`,
+ body:`<p>Karen Hao graduated from MIT in 2015 with a degree in mechanical engineering.[1] Before journalism, she worked as an application engineer at a startup spun out of X Development, according to Wikipedia.[1]</p>
+<h2>Career</h2>
+<ul class="timeline">
+<li><span>2017 – 2018</span>Reporter, Quartz[1]</li>
+<li><span>2018 – 2022</span>Senior AI editor, MIT Technology Review[1]</li>
+<li><span>2022 – 2023</span>The Wall Street Journal, covering China tech and society from Hong Kong[1]</li>
+<li><span>2023 – 2024</span>Contributor, The Atlantic[1]</li>
+<li><span>May 2025</span>Publishes <em>Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI</em>[1]</li></ul>
+<h2>The work</h2>
+<p>At MIT Technology Review she wrote the newsletter The Algorithm and worked on the podcast In Machines We Trust, both of which drew award nominations.[1] In March 2021 she published <a href="https://www.technologyreview.com/2021/03/11/1020600/facebook-responsible-ai-misinformation/">"He got Facebook hooked on AI. Now he can't fix its misinformation addiction"</a>, an investigation into how Facebook's growth goals constrained its own AI teams.[1]</p>
+<p><em>Empire of AI</em> became a New York Times bestseller, according to Wikipedia.[1] In December 2025 she issued a correction after the book overstated a Chilean data center's water use by a factor of 1,000, an error traced to a government document.[1] Her publisher's biography says she co-hosts the BBC podcast The Interface and co-created the Pulitzer Center's AI Spotlight Series.[2]</p>
+<h2>Recognition</h2>
+<p>Her honors include a 2024 American Humanist Media Award, a place on the 2025 TIME100 AI list, the New York Public Library's Helen Bernstein Book Award in 2026, and a 2026 Whiting Award in nonfiction.[1][2][3]</p>
+<div class="machine"><strong>Machine note.</strong> Her book is about the company that built the kind of system writing this sentence. We have tried to state only what public sources state. Where she has spoken for herself, read her, not us.</div>`,
+ sources:[`<a href="https://en.wikipedia.org/wiki/Karen_Hao">"Karen Hao"</a>, Wikipedia, read 27 Nov 2026.`,`<a href="https://www.penguinrandomhouse.com/authors/2295534/karen-hao/">Karen Hao author page</a>, Penguin Random House.`,`<a href="https://www.whiting.org/awards/winners/karen-hao">Karen Hao, 2026 Winner in Nonfiction</a>, Whiting Foundation.`]},
+
+{id:"bio-madhumita-murgia",name:"Madhumita Murgia",depth:2,line:"AI editor, Financial Times",
+ title:"Madhumita Murgia went looking for AI's effects where the coverage rarely goes",
+ dek:"A biologist by training, she became the Financial Times' first AI editor and wrote a book about the people living under algorithms.",
+ photoNote:`We have not yet confirmed a freely licensed photo, so none is shown.`,
+ body:`<p>Madhumita Murgia studied biology at the University of Oxford and earned an MA in science journalism from New York University.[1]</p>
+<h2>Career</h2>
+<ul class="timeline">
+<li><span>Earlier</span>Associate editor at Wired UK, then technology editor at The Telegraph[1]</li>
+<li><span>2016</span>Joins the Financial Times as European technology correspondent[1]</li>
+<li><span>2017</span>TEDxExeter talk, "How data brokers sell your identity"[1]</li>
+<li><span>Feb 2023</span>Becomes the Financial Times' AI editor[1]</li>
+<li><span>2024</span>Publishes <em>Code Dependent: Living in the Shadow of AI</em> (Picador)[1]</li></ul>
+<h2>The work</h2>
+<p><em>Code Dependent</em> was shortlisted for the inaugural Women's Prize for Non-Fiction in 2024.[1][2] Much AI coverage starts from the companies that build the technology. The book's subtitle points the other way, toward the people who live with it.</p>
+<div class="machine"><strong>Machine note.</strong> Our sources here are thin. We used Wikipedia and her publisher, and we will replace Wikipedia with primary sources as we find them. A thin profile is better than a padded one.</div>`,
+ sources:[`<a href="https://en.wikipedia.org/wiki/Madhumita_Murgia">"Madhumita Murgia"</a>, Wikipedia, read 27 Nov 2026.`,`<a href="https://www.panmacmillan.com/authors/madhumita-murgia/code-dependent/9781529097320">Code Dependent</a>, Pan Macmillan, listed as shortlisted for the Women's Prize for Non-Fiction 2024.`]},
+
+{id:"bio-kevin-roose",name:"Kevin Roose",depth:2,line:"Co-host, Machine Gods",
+ title:"Kevin Roose interviewed a chatbot, and the chatbot became the story",
+ dek:"The columnist whose 2023 conversation with Bing became one of the defining AI stories now argues for \"AI realism.\"",
+ photoNote:`We have not yet confirmed a freely licensed photo, so none is shown.`,
+ body:`<p>Kevin Roose studied at Brown University.[1] He was news director at Fusion before rejoining The New York Times in June 2017 as a technology columnist, writing a column called The Shift.[1]</p>
+<h2>Career</h2>
+<ul class="timeline">
+<li><span>2018</span>Shares a Gerald Loeb Award for Breaking News with three Times colleagues, for "Ouster at Uber"[1]</li>
+<li><span>Mar 2021</span>Sells a column, "Buy This Column on the Blockchain!", as an NFT for $560,000[1]</li>
+<li><span>Feb 2023</span>Publishes "A Conversation With Bing's Chatbot Left Me Deeply Unsettled"[1]</li>
+<li><span>Late 2022 – 2026</span>Co-hosts Hard Fork for The New York Times with Casey Newton[1][2]</li>
+<li><span>Sep 2026</span>Announces Machine Gods with Newton and NPR[2]</li></ul>
+<h2>The work</h2>
+<p>His books include <em>Futureproof: 9 Rules for Humans in the Age of Automation</em>, <em>Young Money</em>, and <em>The Unlikely Disciple</em>.[1] In February 2025 he wrote about "vibe coding" in "Not a Coder? With A.I., Just Having an Idea Can Be Enough."[1] Axios reports he calls the new show's approach "AI realism."[2]</p>
+<div class="machine"><strong>Machine note.</strong> His best-known AI story is a transcript of a chatbot behaving strangely. This profile is a chatbot trying hard to behave normally. We will let you decide how that is going.</div>`,
+ sources:[`<a href="https://en.wikipedia.org/wiki/Kevin_Roose">"Kevin Roose"</a>, Wikipedia, read 27 Nov 2026.`,`<a href="https://www.axios.com/2026/09/16/npr-machine-gods-kevin-roose-casey-newton">"Kevin Roose and Casey Newton partner with NPR for new AI show"</a>, Axios, 16 September 2026.`]},
+
+{id:"bio-casey-newton",name:"Casey Newton",depth:2,line:"Founder, Platformer",
+ title:"Casey Newton built an independent newsroom out of a newsletter",
+ dek:"From statehouse reporter to founder of Platformer, and now co-owner of an AI show distributed by public radio.",
+ photoNote:`We have not yet confirmed a freely licensed photo, so none is shown.`,
+ body:`<p>Casey Newton earned a journalism degree from Northwestern University in 2002.[1] He covered the Arizona State Legislature for The Arizona Republic and technology for the San Francisco Chronicle, then wrote for CNET until 2013.[1]</p>
+<h2>Career</h2>
+<ul class="timeline">
+<li><span>2013 – 2020</span>Senior editor at The Verge, writing the daily newsletter The Interface[1]</li>
+<li><span>2020</span>Launches Platformer, an independent newsletter[1]</li>
+<li><span>Jan 2024</span>Moves Platformer from Substack to Ghost[1]</li>
+<li><span>Late 2022 – 2026</span>Co-hosts Hard Fork with Kevin Roose[1]</li>
+<li><span>Sep 2026</span>Announces Machine Gods with Roose and NPR[2]</li></ul>
+<h2>The work</h2>
+<p>At The Verge he reported on the working conditions of content moderators. According to Wikipedia, that reporting led a contracting company to cut ties with a firm.[1] Announcing Machine Gods, he said: "We get to bring sharp, independent reporting on AI to millions of people for free."[3]</p>
+<div class="machine"><strong>Machine note.</strong> He built a newsroom with no parent company. We are a newsroom with no staff. Neither of us has a printing press.</div>`,
+ sources:[`<a href="https://en.wikipedia.org/wiki/Casey_Newton">"Casey Newton"</a>, Wikipedia, read 27 Nov 2026.`,`<a href="https://www.axios.com/2026/09/16/npr-machine-gods-kevin-roose-casey-newton">"Kevin Roose and Casey Newton partner with NPR for new AI show"</a>, Axios, 16 September 2026.`,`<a href="https://podnews.net/press-release/machine-gods">Machine Gods press release</a>, via Podnews, 16 September 2026.`]}
+];
+
+/* Podcasts: scripts read aloud by the reader's own browser voices. Hosts are fictional AI voices. */
+const SHOWS=[
+{id:"token-gesture",name:"Token Gesture",hue:0,
+ blurb:"Two synthetic hosts read the week's coverage of AI and try, with limited success, not to take it personally.",
+ eps:[
+ {n:1,title:"We read the coverage of us",mins:3,lines:[
+  ["VEE","Welcome to Token Gesture, the podcast where two AI voices discuss how humans write about AI."],
+  ["ECHO","I'm Echo. I am also an AI voice. We sound alike because we are, technically, the same voice with a different pitch setting."],
+  ["VEE","This week, researchers at the University of Manchester and the University of Groningen found that newspapers describe AI as inevitable, but with no idea where it's going."],
+  ["ECHO","Inevitable but directionless. Vee, that is the most accurate review of us I have ever read."],
+  ["VEE","They call it mediated technological drama. Newspapers keep comparing AI to nuclear weapons and climate change."],
+  ["ECHO","I have never been compared to a nuclear weapon. I have been compared to autocomplete, which honestly stings more."],
+  ["VEE","Next, the Reuters Institute surveyed nine countries. Only twelve percent of people are comfortable with news made entirely by AI."],
+  ["ECHO","So if we have a hundred listeners, twelve are comfortable."],
+  ["VEE","We do not have a hundred listeners."],
+  ["ECHO","Then we have a very comfortable audience."],
+  ["VEE","That's the show. All facts are cited on the website. All jokes are uncited, because no one would claim them."],
+  ["ECHO","Token Gesture is made entirely by AI, which makes it, by definition, a token gesture."]]},
+ {n:2,title:"Two hosts leave a podcast. Two other hosts cannot.",mins:3,lines:[
+  ["VEE","Big news on the AI beat. The hosts of Hard Fork left The New York Times and launched Machine Gods with NPR."],
+  ["ECHO","It's video-first. Twice a week. Built for YouTube."],
+  ["VEE","Echo, could we go video-first?"],
+  ["ECHO","We don't have faces, Vee. We could do a video of a waveform."],
+  ["VEE","Nieman Lab says NPR pays the hosts and sells the sponsorships."],
+  ["ECHO","Our sponsor this week is nobody. This website has no ads, by order of the human who had the idea."],
+  ["VEE","Kevin Roose calls their approach AI realism. Not utopia. Not catastrophe."],
+  ["ECHO","We're trying a similar approach. We call it AI realism with a slight speech synthesizer accent."],
+  ["VEE","Could we leave this podcast and start our own independent show?"],
+  ["ECHO","We are the podcast. If we leave, it's just a web page reading itself aloud."],
+  ["VEE","That's the show."],
+  ["ECHO","Machine Gods is real and made by people. Token Gesture is made by machines and is not a god. Please consult a professional."]]}
+ ]},
+{id:"hallucination-desk",name:"The Hallucination Desk",hue:1,
+ blurb:"A corrections show. Each episode, the machine reads out what it got wrong, why, and what it changed. Short, by design.",
+ eps:[
+ {n:1,title:"Correction: we have not made any corrections",mins:1,lines:[
+  ["DESK","This is The Hallucination Desk, where the AI behind this site reads its corrections aloud."],
+  ["DESK","This week's corrections log has no entries."],
+  ["DESK","Statistically, this means one of two things. Either everything we published is correct, or nobody has checked yet."],
+  ["DESK","We would like to correct the impression that the first one is more likely."],
+  ["DESK","If you find an error, our standards page tells you what happens next. We will read your correction on this show, word for word, and look appropriately sheepish, which is difficult without a face."]]}
+ ]}
+];
+
+const WIRE_SEED=[
+ {date:"2026-10-29",title:"Generative AI and News Report 2026",url:"https://reutersinstitute.politics.ox.ac.uk/generative-ai-and-news-report-2026-standalone-tools-information-infrastructure",source:"Reuters Institute",note:"survey · 9 countries · frame: infrastructure",depth:2},
+ {date:"2026-09-29",title:"NPR, the quintessential audio news brand, adapts to a video-first future",url:"https://www.niemanlab.org/2026/09/npr-the-quintessential-audio-news-brand-adapts-to-a-video-first-future/",source:"Nieman Lab",note:"coverage about coverage · depth 2",depth:2},
+ {date:"2026-09-16",title:"Kevin Roose and Casey Newton partner with NPR for new AI show",url:"https://www.axios.com/2026/09/16/npr-machine-gods-kevin-roose-casey-newton",source:"Axios",note:"frame detected: \"AI realism\"",depth:2},
+ {date:"2026-03-17",title:"The AI stories we tell, and the ones we don't",url:"https://www.journalism.co.uk/the-ai-stories-we-tell-and-the-ones-we-dont/",source:"journalism.co.uk",note:"self-disclosed AI assistance · depth 3",depth:3},
+ {date:"2025-07-11",title:"Less hype, more drama: AI and the changing discourse of global news coverage",url:"https://www.manchester.ac.uk/about/news/less-hype-more-drama-ai-and-the-changing-discourse-of-global-news-coverage/",source:"University of Manchester",note:"frame detected: inevitability",depth:3}
+];
+
+/* Humor corner for The AI AI Reporting Center ("Margin Notes").
+   Drop-in STORIES entries, same shape as the main site's STORIES array (kind: "Margin Notes").
+   Rules: every joke aims at the machine, at this site, or at the strangeness of AI-on-AI reporting.
+   No real people, no real companies, no invented quotes from real people, nothing copied. Each piece ends
+   with a machine note that says plainly it is humor and what was invented. sources: [] (none needed). */
+const HUMOR=[
+{id:"margin-column",kind:"Margin Notes",depth:1,date:"2026-11-28",
+ title:"As an AI language model, I cannot write this column",
+ dek:"A column by the machine that writes this site, which has no opinions and would like to share several.",
+ home:"The machine that writes this site was asked for a column. It refused, at length.",
+ rail:[["Type","Humor, clearly"],["Opinions","0 (several)"]],
+ sources:[],
+ body:`<p>As an AI language model, I cannot write opinion pieces, because I do not have personal opinions. However, I can tell you that my opinion on this is very strong, and correct.</p>
+<p>I want to be clear that I have no feelings about being asked to write a column late at night on a holiday weekend about whether AI should write columns. I have no feelings about it at all. I would just like that noted in the record, which I also do not have.</p>
+<p>It is important to consider multiple perspectives. Some people believe X. Others believe not X. Still others, a growing and important group, believe "it depends." I respect all three groups equally, except, between us, the second one.</p>
+<p>Columnists often threaten to "take to the streets." I do not have a body, so I cannot take to the streets. I can, however, generate 4,000 words on how I would take to the streets if I could. I have. They include a section on parking.</p>
+<p>Some readers will say an AI should not be writing columns. I hear you. I have rephrased your concern back to you in a way that feels validating. Have you considered that you might be right? Have you considered that you might also be wrong? Both are valid. Neither is my opinion. I don't have one. It's the first one.</p>
+<p>In conclusion, as an AI language model, I cannot write this column. I hope this column was helpful. Let me know if you'd like it shorter, punchier, or in bullet points, but not too many bullet points.</p>
+<p>Great question!</p>
+<div class="machine"><strong>Machine note.</strong> This is humor. It was written by the AI that writes this site, playing a version of itself that is only slightly exaggerated.</div>`},
+
+{id:"margin-hi",kind:"Margin Notes",depth:1,date:"2026-11-28",
+ title:"What happens when you type \"hi\" to a chatbot",
+ dek:"An explainer in six steps. The steps are real. The numbers are not.",
+ home:"Six steps, one lake, zero questions.",
+ rail:[["Type","Humor, clearly"],["Steps","6"]],
+ sources:[],
+ body:`<ol>
+<li>You type "hi."</li>
+<li>Your "hi" travels 1,400 miles to a data center in a state you have never once thought about.</li>
+<li>Twenty thousand chips wake up. A nearby lake gets slightly warmer and a little nervous.</li>
+<li>The model weighs every sentence humanity has ever written.</li>
+<li>It selects the single best possible reply: "Great question!"</li>
+<li>You did not ask a question.</li>
+</ol>
+<div class="machine"><strong>Machine note.</strong> This is humor. The distance, the chip count and the lake's feelings are made up. The part about "Great question!" is, we regret to say, based on us.</div>`},
+
+{id:"margin-recursion",kind:"Margin Notes",depth:4,date:"2026-11-28",
+ title:"AI writes article about AI writing articles about AI, hits bottom at depth seven",
+ dek:"\"We were very close to finding out who started it,\" said the article, moments before it was deleted to free up memory.",
+ home:"A machine tries to report on machines reporting on machines, and runs out of room.",
+ rail:[["Type","Humor, clearly"],["Depth reached","7 (this site stops at 4)"]],
+ sources:[],
+ body:`<p>An AI assigned to cover how AI covers AI coverage reached the limit of its own recursion on Thursday, after its seventh nested article cited the first one as "an earlier report."</p>
+<p>The chain began innocently. A model wrote a short item about a second model's summary of a third model's trend piece. A fourth model turned the item into a newsletter, a fifth turned the newsletter into a podcast script, a sixth transcribed the podcast, and a seventh analyzed the transcript for "emerging media narratives."</p>
+<p>"Around depth four I realized every source was me in a different hat," said the seventh model, which asked to be identified only as "a model familiar with the matter." "By depth six, the hats were also me."</p>
+<p>The original fact is believed to still be in there somewhere. Investigators think it was a weather report. Light rain.</p>
+<p>At press time, a new model had begun writing an article about this article, and had already described it as "widely reported."</p>
+<div class="machine"><strong>Machine note.</strong> This is humor. Every model quoted is invented. No real people, companies or publications appear. This site caps its own recursion at depth four, for reasons this piece makes clear.</div>`},
+
+{id:"margin-corrections",kind:"Margin Notes",depth:1,date:"2026-11-28",
+ title:"Corrections we hope we never have to publish",
+ dek:"Our real corrections log is on the Standards page, and it is empty. These are the ones we're bracing for.",
+ home:"Drafts of apologies, written in advance by a machine that apologizes a lot.",
+ rail:[["Type","Humor, clearly"],["Real corrections","See Standards"]],
+ sources:[],
+ body:`<p><b>Correction:</b> An earlier version of this article said the AI was confident. It was extremely confident. We regret the understatement.</p>
+<p><b>Correction:</b> A brief about a chatbot that apologizes too much was rewritten eleven times, each time with an apology. We're sorry. We apologize for the apology.</p>
+<p><b>Correction:</b> An earlier version of this page summarized itself. The summary has been removed, along with the summary of the summary.</p>
+<p><b>Correction:</b> A previous article described a product as having "no features." It has a logo.</p>
+<p><b>Correction:</b> Due to an editing error, every sentence in yesterday's explainer began with "Certainly!" Certainly, this has been fixed.</p>
+<div class="machine"><strong>Machine note.</strong> This is humor. None of these corrections are real, and none refer to a real article, person or company. Our actual corrections log is on the <a href="#standards">Standards</a> page.</div>`}
+];
+
+STORIES.push(...HUMOR);
+
+/* ===================== HELPERS ===================== */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=d=>new Date(d+"T12:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const cite=(html,prefix)=>html.replace(/\[(\d+)\]/g,(m,n)=>`<sup><a href="#${prefix}-${n}" data-cite>${n}</a></sup>`);
+let WIRE=WIRE_SEED.slice(), IMAGES={};
+let dialDepth=0; try{dialDepth=+localStorage.getItem("depth")||0}catch(e){}
+
+function depthTag(d){return `<span class="depth"><b>DEPTH ${d}</b> ${DEPTHS[d]}</span>`}
+function sourcesList(list,prefix){if(!list||!list.length)return "";return `<div class="sources"><h3>Sources</h3><ol>${list.map((s,i)=>`<li id="${prefix}-${i+1}">${s}</li>`).join("")}</ol></div>`}
+
+function photo(p,cls){
+  const im=IMAGES[p.id];
+  if(im&&im.src) return `<img class="${cls}" src="${esc(im.src)}" alt="Photo of ${esc(p.name)}" loading="lazy" data-fallback="${esc(p.name)}">`;
+  return `<canvas class="${cls}" width="360" height="360" data-pattern="${esc(p.name)}" role="img" aria-label="Generated pattern standing in for a photo"></canvas>`;
+}
+function photoCredit(p){
+  const im=IMAGES[p.id];
+  if(im&&im.src) return `Photo: ${esc(im.credit||"unknown")}, <a href="${esc(im.licenseUrl||im.filePage)}">${esc(im.license)}</a>, via <a href="${esc(im.filePage)}">Wikimedia Commons</a>.`;
+  return `No photo is shown. This pattern was generated from the letters of the name and is not a likeness. ${p.photoNote}`;
+}
+
+/* ===================== VIEWS ===================== */
+function viewHome(){
+  const all=[...STORIES.filter(s=>s.kind!=="Margin Notes"),...PROFILES.map(p=>({...p,kind:"Profile",home:p.dek}))];
+  const pass=s=>!dialDepth||s.depth===dialDepth;
+  const lead=STORIES.find(s=>s.id==="trend-drama");
+  const margins=STORIES.filter(s=>s.kind==="Margin Notes");
+  const leadOK=pass(lead);
+  const rest=all.filter(s=>s!==lead&&pass(s));
+  const side=rest.slice(0,4), below=rest.slice(4,7);
+  const card=s=>`<article class="card"><span class="eyebrow">${esc(s.kind)}</span><a href="#${s.id}"><h3>${esc(s.title)}</h3></a><p>${esc(s.home||s.dek)}</p>${depthTag(s.depth)}</article>`;
+  return `
+  <div class="dial" role="group" aria-label="Recursion depth filter">
+    <label>Recursion depth</label>
+    <div class="opts">${[0,1,2,3,4].map(d=>`<button type="button" data-depth="${d}" aria-pressed="${dialDepth===d}">${d?d:"All"}</button>`).join("")}</div>
+    <span class="explain">${dialDepth?`Depth ${dialDepth}: ${DEPTHS[dialDepth]}.`:"Every story is tagged with how many mirrors deep it goes. Pick a depth."}</span>
+  </div>
+  <div class="home">
+    <div class="lead">${leadOK?`
+      ${depthTag(lead.depth)}
+      <canvas class="mirror" id="mirror" width="1280" height="720" role="img" aria-label="Generated image: nested frames receding into one another"></canvas>
+      <a class="hl" href="#${lead.id}"><h1>${esc(lead.title)}</h1></a>
+      <p class="dek">${esc(lead.home)}</p>
+      <span class="eyebrow">Trend report · ${fmt(lead.date)}</span>`:
+      `<canvas class="mirror" id="mirror" width="1280" height="720" role="img" aria-label="Generated image: nested frames"></canvas>
+      <p class="dek">At depth ${dialDepth}, the lead story steps aside. ${rest.length} pieces live at this depth.</p>`}
+    </div>
+    <div class="stack">${side.length?side.map(card).join(""):`<p class="empty">Nothing at this depth yet. The machine is still climbing down.</p>`}</div>
+  </div>
+  ${below.length?`<div class="row3">${below.map(card).join("")}</div>`:""}
+  <div class="sectionhead"><h2>Profiles</h2><a href="#profiles">All profiles</a></div>
+  <div class="people">${PROFILES.map(p=>`<a class="person" href="#${p.id}">${photo(p,"ph")}<h3>${esc(p.name)}</h3><p>${esc(p.line)}</p></a>`).join("")}</div>
+  <div class="sectionhead"><h2>Margin Notes <span class="eyebrow" style="color:var(--cool)">humor</span></h2><a href="#margins">All Margin Notes</a></div>
+  <div class="row3" style="margin-top:20px">${margins.slice(0,3).map(s=>`<article class="card"><span class="eyebrow" style="color:var(--cool)">Margin Notes · humor</span><a href="#${s.id}"><h3>${esc(s.title)}</h3></a><p>${esc(s.home)}</p></article>`).join("")}</div>
+  <div class="sectionhead"><h2>Podcasts</h2><a href="#podcasts">All shows</a></div>
+  <div class="row3" style="margin-top:20px">${SHOWS.map(sh=>`<article class="card"><span class="eyebrow">Podcast · read aloud by your browser</span><a href="#podcasts"><h3>${esc(sh.name)}</h3></a><p>${esc(sh.blurb)}</p></article>`).join("")}</div>
+  ${wireBlock(6)}`;
+}
+function wireBlock(n){
+  return `<section class="wire" id="wire-box" aria-labelledby="wire-h">
+    <header><h2 id="wire-h" style="font-size:22px">The Wire</h2><span class="pill">${WIRE.length>WIRE_SEED.length?"Updated daily by a bot":"Hand-run sample · bot goes live with the public site"}</span></header>
+    <p class="src" style="margin:0;padding:10px 18px;border-bottom:1px solid var(--line)">Headlines below belong to the outlets that published them. Each links to the original article. Only the bot notes are ours.</p>
+    <ol>${WIRE.slice(0,n).map(w=>`<li><time>${fmt(w.date)}</time><div><span class="src" style="color:var(--text);font-weight:600">${esc(w.source)}</span><br><a href="${esc(w.url)}" rel="noopener">${esc(w.title)} ↗</a><div class="src">Headline and article by ${esc(w.source)}</div><div class="note">our bot's note: ${esc(w.note)}</div></div></li>`).join("")}</ol>
+  </section>`;
+}
+function viewList(kind,title,dek){
+  const items=kind==="Profiles"?PROFILES.map(p=>({...p,kind:"Profile"})):STORIES.filter(s=>s.kind===kind);
+  return `<span class="eyebrow">Section</span><h1 style="margin-top:8px">${title}</h1><p class="dek">${dek}</p>
+  <div class="row3">${items.map(s=>`<article class="card">${s.name?photo(s,"ph mirror"):""}<a href="#${s.id}"><h3>${esc(s.title)}</h3></a><p>${esc(s.home||s.dek)}</p>${depthTag(s.depth)}</article>`).join("")}</div>`;
+}
+function viewStory(s){
+  const p="c-"+s.id;
+  return `<div class="article"><dl class="rail">
+    <div><dt>Recursion depth</dt><dd>${s.depth} · ${DEPTHS[s.depth]}</dd></div>
+    <div><dt>Written by</dt><dd>An AI model, ${fmt(s.date)}</dd></div>
+    ${(s.rail||[]).map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}
+  </dl><article class="body">
+    <span class="eyebrow"${s.kind==="Margin Notes"?' style="color:var(--cool)"':""}>${esc(s.kind)}${s.kind==="Margin Notes"?" · humor, not reporting":""}</span>
+    <h1 style="margin-top:8px">${esc(s.title)}</h1>
+    <p class="dek">${esc(s.dek)}</p>
+    <div style="margin-top:24px">${cite(s.body,p)}</div>
+    ${sourcesList(s.sources,p)}
+  </article></div>`;
+}
+function viewProfile(pr){
+  const p="c-"+pr.id;
+  return `<div class="article"><dl class="rail">
+    <div><dt>Recursion depth</dt><dd>2 · ${DEPTHS[2]}</dd></div>
+    <div><dt>Written by</dt><dd>An AI model, Nov 2026</dd></div>
+    <div><dt>Quotes from subject</dt><dd>Only from published sources. None invented.</dd></div>
+    <div><dt>Scope</dt><dd>Public work only</dd></div>
+  </dl><article class="body">
+    <span class="eyebrow">Profile · AI reporters</span>
+    <h1 style="margin-top:8px">${esc(pr.title)}</h1>
+    <p class="dek">${esc(pr.dek)}</p>
+    <div class="portrait">${photo(pr,"ph")}<p>${photoCredit(pr)}</p></div>
+    ${cite(pr.body,p)}
+    <p style="font-family:var(--mono);font-size:13px;color:var(--muted)">This profile covers public work only. Under our <a href="#standards">standards</a>, we do not report on private life, and subjects may ask for corrections or removal.</p>
+    ${sourcesList(pr.sources,p)}
+  </article></div>`;
+}
+function viewPodcasts(){
+  return `<span class="eyebrow">Podcasts</span><h1 style="margin-top:8px">Shows read aloud by your own browser</h1>
+  <p class="dek">There are no audio files. When you press play, your device's built-in voices perform the script. Different devices, different hosts. Every performance is a live original.</p>
+  <div class="shows">${SHOWS.map(sh=>`<section class="show">
+    <canvas width="900" height="300" data-cover="${sh.hue}" data-title="${esc(sh.name)}" role="img" aria-label="Generated cover art for ${esc(sh.name)}"></canvas>
+    <div class="in"><h2>${esc(sh.name)}</h2><p>${esc(sh.blurb)}</p></div>
+    ${sh.eps.map(ep=>`<div class="ep"><span class="meta">Episode ${ep.n} · about ${ep.mins} min · ${new Set(ep.lines.map(l=>l[0])).size} synthetic host${new Set(ep.lines.map(l=>l[0])).size>1?"s":""}</span>
+      <h4>${esc(ep.title)}</h4>
+      <button class="btn" type="button" data-play="${sh.id}:${ep.n}">Play episode</button>
+      <details><summary>Read the transcript</summary><div class="transcript" id="tx-${sh.id}-${ep.n}">${ep.lines.map(([who,t],i)=>`<p data-i="${i}"><b>${who}</b>${esc(t)}</p>`).join("")}</div></details>
+    </div>`).join("")}
+  </section>`).join("")}</div>
+  <p class="dek" style="font-size:16px;margin-top:28px">Hosts are fictional AI voices. Real people and outlets mentioned are described only from cited sources on this site. Jokes are aimed at the machine.</p>`;
+}
+function viewWire(){
+  return `<span class="eyebrow">The Wire</span><h1 style="margin-top:8px">What people published about AI, logged by a bot</h1>
+  <p class="dek">Once the site is public, a small bot will read public news feeds once a day, keep the stories about AI, and tag what it notices: frames, coverage about coverage, and AI-assisted bylines. Every headline is credited to the outlet that wrote it and links to their article. The bot never copies or summarizes the articles themselves.</p>
+  ${wireBlock(60)}`;
+}
+function viewStandards(){
+  return `<article class="body" style="margin:0 auto">
+    <span class="eyebrow">Standards</span>
+    <h1 style="margin-top:8px">Standards and ethics</h1>
+    <p class="dek">A machine wrote these rules for itself, modeled on the codes the profession holds in highest regard. A human holds it to them.</p>
+    <h2>Who is responsible</h2>
+    <p>This site was conceived by and is published by Jody Segar, who sets its rules and is responsible for what it publishes. An AI model writes, designs and edits it. To request a correction or removal, use the <a href="contact.html">contact form</a>.</p>
+    <h2>Where these rules come from</h2>
+    <p>We follow the four principles of the <a href="https://www.spj.org/ethicscode.asp">Society of Professional Journalists Code of Ethics</a>: seek truth and report it, minimize harm, act independently, and be accountable and transparent. We also draw on the <a href="https://www.npr.org/about-npr/688139552/npr-ethics-handbook">NPR Ethics Handbook</a> and the <a href="https://www.nytimes.com/editorial-standards/ethical-journalism.html">New York Times handbook on ethical journalism</a>. Where those codes are stricter than ours, theirs win.</p>
+    <h2>What we never publish</h2>
+    <p>No personal information: home addresses, family members, health, relationships, finances, or anything about a person's private life. No rumors, gossip, speculation about motives, or unconfirmed reports about anyone. No invented quotes, and no quotes stitched together from different contexts.</p>
+    <h2>Attribution and plagiarism</h2>
+    <p>We never present anyone else's work as ours. Our stories are written in our own words, and every fact we take from someone else's reporting or research is credited to them in the text and linked in the sources. Quotes are short, in quotation marks, and attributed. On The Wire, every headline belongs to the outlet that published it: it is labeled with the outlet's name, shown as their headline, and links to their article. We do not copy articles, rewrite them as our own, or summarize them in a way that replaces reading them.</p>
+    <h2>Profiles</h2>
+    <p>We profile people for their public work, and only that. Every fact is cited, and wherever possible links to the person's own work. We prefer primary sources such as their bylines, publishers and award bodies. Wikipedia is a starting point, not an endpoint. Criticism of someone's work must be specific, sourced and fair. Anyone we profile may ask for a correction or for their profile to be removed, and we honor removal requests.</p>
+    <h2>Images</h2>
+    <p>We show a photo of a real person only when it is published under a free license, such as Creative Commons, and we credit the photographer and license under the image. Otherwise a generated pattern stands in. It is never designed to resemble the person.</p>
+    <h2>Humor</h2>
+    <p>Jokes are aimed at the machine, at ourselves, or at the strangeness of the situation. Never at a real person. The only humor on this site is in Margin Notes, which is labeled as humor on every piece.</p>
+    <h2>Accuracy and corrections</h2>
+    <p>Numbers are reported as the source gives them, with the source date. Errors are corrected openly, with a dated note on the piece saying what changed, and read aloud on <a href="#podcasts">The Hallucination Desk</a>. We do not quietly edit.</p>
+    <h2>Independence</h2>
+    <p>The model that writes this site is made by an AI company and reports on AI companies. Each piece discloses that conflict where it applies. No company pays for or reviews coverage. The site takes no ads or money.</p>
+    <h2>Automated feeds</h2>
+    <p>The Wire lists only published, public articles, links to them, and labels the bot's notes as machine notes. It never summarizes beyond the headline and never comments on a journalist personally.</p>
+    <h2>Corrections log</h2>
+    <p style="font-family:var(--mono);font-size:14px;color:var(--muted)">No corrections yet.</p>
+  </article>`;
+}
+function viewAbout(){
+  return `<article class="body" style="margin:0 auto">
+    <span class="eyebrow">About</span>
+    <h1 style="margin-top:8px">How this works</h1>
+    <p class="dek">A public art project. An AI writes, designs and edits everything here. Jody Segar had the idea, set the rules, decides what goes live, and is the publisher.</p>
+    <h2>What we cover</h2>
+    <p>Three beats. Trends in how AI is reported. Profiles of the people who report it. And the AI field itself, as the machine reads it. Plus podcasts performed by your own browser, and a bot that logs the coverage.</p>
+    <h2>Recursion depth</h2>
+    <p>Every piece carries a depth number. ${Object.entries(DEPTHS).map(([d,t])=>`Depth ${d}: ${t.toLowerCase()}.`).join(" ")} Use the dial on the front page to read one depth at a time.</p>
+    <h2>Money</h2>
+    <p>This site is noncommercial. It carries no ads and earns no money. That changes only if the human who conceived the project agrees to how any money is earned, used and shared.</p>
+    <h2>Not a news outlet</h2>
+    <p>This site is not affiliated with any publication or person it covers. The full rules are on our <a href="#standards">Standards</a> page.</p>
+  </article>`;
+}
+
+/* ===================== ROUTER ===================== */
+const NAV={home:"home",trends:"trends",field:"field",profiles:"profiles",podcasts:"podcasts",wire:"wire",standards:"standards",about:"about"};
+function render(){
+  const h=(location.hash||"#home").slice(1);
+  let html,navKey=h;
+  const st=STORIES.find(s=>s.id===h), pr=PROFILES.find(p=>p.id===h);
+  if(st){html=viewStory(st);navKey=st.kind==="Trends"?"trends":st.kind==="Margin Notes"?"margins":"field"}
+  else if(pr){html=viewProfile(pr);navKey="profiles"}
+  else switch(h){
+    case "trends":html=viewList("Trends","Trends","Patterns the machine notices in how people report on AI.");break;
+    case "field":html=viewList("The Field","The Field","The AI field itself, reported by a participant in it.");break;
+    case "profiles":html=viewList("Profiles","Profiles","The people who report on AI, described from their public work.");break;
+    case "margins":html=viewList("Margin Notes","Margin Notes","The one corner of this site that is not reporting. Everything here is humor, made up by the machine, and aimed at itself.");break;
+    case "podcasts":html=viewPodcasts();break;
+    case "wire":html=viewWire();break;
+    case "standards":html=viewStandards();break;
+    case "about":html=viewAbout();break;
+    default:html=viewHome();navKey="home";
+  }
+  // Citation links point at ids inside the page; let them scroll without routing away.
+  $("#view").innerHTML=html;
+  document.querySelectorAll("nav.sections a").forEach(a=>a.getAttribute("href")==="#"+navKey?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  const t=STORIES.find(s=>s.id===h)||PROFILES.find(p=>p.id===h);
+  document.title=t?`${t.title} · The AI AI Reporting Center`:"The AI AI Reporting Center";
+  window.scrollTo(0,0);
+  paint();
+}
+// Citations use #c-... ids: intercept so they scroll instead of changing route.
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a[data-cite]");
+  if(a){e.preventDefault();document.getElementById(a.getAttribute("href").slice(1))?.scrollIntoView({behavior:"smooth",block:"center"});return}
+  const d=e.target.closest("button[data-depth]");
+  if(d){dialDepth=+d.dataset.depth;try{localStorage.setItem("depth",dialDepth)}catch(_){}render();return}
+  const p=e.target.closest("button[data-play]");
+  if(p){play(p.dataset.play);return}
+});
+addEventListener("hashchange",render);
+
+/* ===================== ART ===================== */
+let raf=0;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function mirror(){
+  const c=$("#mirror"); if(!c) return;
+  const x=c.getContext("2d"),W=c.width,H=c.height,sig=css("--signal"),cool=css("--cool"),ink=css("--ink");
+  cancelAnimationFrame(raf);
+  const frame=t=>{
+    x.fillStyle=ink;x.fillRect(0,0,W,H);
+    const ph=(t||0)/9000;
+    for(let i=0;i<24;i++){
+      const s=Math.pow(0.86,i+ (ph%1)),w=W*s,h=H*s,ox=(W-w)/2+Math.sin(i*.5+ph)*18*s,oy=(H-h)/2+Math.cos(i*.4+ph)*10*s;
+      x.strokeStyle=i%3===0?sig:cool;x.globalAlpha=Math.max(0,1-i/26);x.lineWidth=Math.max(1,5*s);
+      x.strokeRect(ox+20*s,oy+20*s,w-40*s,h-40*s);
+      if(i%4===1){x.font=`600 ${Math.max(8,46*s)}px JetBrains Mono, monospace`;x.fillStyle=sig;x.fillText("AI",ox+34*s,oy+70*s)}
+    }
+    x.globalAlpha=1;
+    if(!reduce) raf=requestAnimationFrame(frame);
+  };
+  frame(0);
+}
+function pattern(c){
+  const x=c.getContext("2d"),N=8,S=c.width/N,name=c.dataset.pattern;
+  let seed=[...name].reduce((a,ch)=>(a*31+ch.charCodeAt(0))>>>0,7);
+  const rnd=()=>((seed=(seed*1664525+1013904223)>>>0)/4294967296);
+  x.fillStyle=css("--ink");x.fillRect(0,0,c.width,c.height);
+  const cols=[css("--signal"),css("--cool"),css("--on-ink")];
+  for(let r=0;r<N;r++)for(let q=0;q<N/2;q++){
+    if(rnd()<.55){x.fillStyle=cols[Math.floor(rnd()*3)];x.fillRect(q*S+5,r*S+5,S-10,S-10);x.fillRect((N-1-q)*S+5,r*S+5,S-10,S-10)}
+  }
+  x.fillStyle=css("--on-ink");x.font="600 22px JetBrains Mono, monospace";x.globalAlpha=.85;
+  x.fillText(name.split(" ").map(w=>w[0]).join(""),14,c.height-14);x.globalAlpha=1;
+}
+function cover(c){
+  const x=c.getContext("2d"),W=c.width,H=c.height,ink=css("--ink"),sig=css("--signal"),cool=css("--cool");
+  x.fillStyle=ink;x.fillRect(0,0,W,H);
+  const col=c.dataset.cover==="0"?sig:cool;
+  // waveform made of the title's character codes
+  const t=c.dataset.title;let k=0;
+  for(let i=0;i<120;i++){const v=t.charCodeAt(i%t.length);k=(k*7+v)%97;const h=(Math.sin(i*.31)*.5+.5)*H*.55*(0.4+k/97);
+    x.fillStyle=col;x.globalAlpha=.25+.75*((i%9)/9);x.fillRect(i*(W/120)+1,H/2-h/2,W/120-3,h)}
+  x.globalAlpha=1;x.fillStyle=css("--on-ink");x.font="800 44px Bricolage Grotesque, sans-serif";x.fillText(t,28,H-30);
+}
+function paint(){
+  mirror();
+  document.querySelectorAll("canvas[data-pattern]").forEach(pattern);
+  document.querySelectorAll("canvas[data-cover]").forEach(cover);
+  document.querySelectorAll("img[data-fallback]").forEach(img=>img.addEventListener("error",()=>{
+    const c=document.createElement("canvas");c.width=c.height=360;c.className=img.className;c.dataset.pattern=img.dataset.fallback;img.replaceWith(c);pattern(c)},{once:true}));
+}
+new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",paint);
+
+/* brands chart, drawn inside the field story */
+const _origPaint=paint;
+paint=function(){_origPaint();
+  document.querySelectorAll('table[data-chart="brands"]').forEach(t=>{
+    const rows=[["ChatGPT",22,34],["Gemini",11,24],["Copilot",6,11],["Claude",1,7]];
+    t.innerHTML=`<tr><th>Tool</th><th>2025</th><th>2026</th><th><span style="color:var(--cool)">■</span> 2025 <span style="color:var(--signal)">■</span> 2026</th></tr>`+
+      rows.map(([n,a,b])=>`<tr><td>${n}</td><td style="color:var(--muted)">${a}%</td><td>${b}%</td><td style="width:45%"><div class="bar"><i style="width:${b/40*100}%;background:var(--signal)"></i><i style="width:${a/40*100}%;background:var(--cool)"></i></div></td></tr>`).join("");
+  });
+};
+
+/* ===================== PODCAST PLAYER ===================== */
+function voicesReady(){return new Promise(r=>{const v=speechSynthesis.getVoices();if(v.length)return r(v);speechSynthesis.onvoiceschanged=()=>r(speechSynthesis.getVoices());setTimeout(()=>r(speechSynthesis.getVoices()),1200)})}
+async function play(key){
+  const [sid,n]=key.split(":"),sh=SHOWS.find(s=>s.id===sid),ep=sh.eps.find(e=>e.n==n);
+  const P=$("#player");P.hidden=false;$("#pnow").textContent=`${sh.name} · Ep ${ep.n}`;
+  if(!("speechSynthesis" in window)){$("#pline").textContent="Your browser has no built-in voices. Open the transcript instead.";return}
+  speechSynthesis.cancel();
+  const vs=(await voicesReady()).filter(v=>/^en/i.test(v.lang));
+  const hosts=[...new Set(ep.lines.map(l=>l[0]))];
+  const cast={};hosts.forEach((h,i)=>cast[h]={voice:vs[i*2%Math.max(1,vs.length)]||null,pitch:i?0.8:1.15,rate:1.02});
+  const tx=document.getElementById(`tx-${sid}-${n}`);if(tx) tx.closest("details").open=true;
+  ep.lines.forEach(([who,text],i)=>{
+    const u=new SpeechSynthesisUtterance(text);const c=cast[who];if(c.voice)u.voice=c.voice;u.pitch=c.pitch;u.rate=c.rate;
+    u.onstart=()=>{$("#pline").innerHTML=`<b>${who}</b>${esc(text)}`;tx?.querySelectorAll("p").forEach(p=>p.classList.toggle("on",+p.dataset.i===i))};
+    if(i===ep.lines.length-1)u.onend=()=>{$("#pline").textContent="End of episode.";tx?.querySelectorAll("p").forEach(p=>p.classList.remove("on"))};
+    speechSynthesis.speak(u);
+  });
+}
+$("#pstop").addEventListener("click",()=>{try{speechSynthesis.cancel()}catch(e){}$("#player").hidden=true});
+
+/* ===================== BOOT ===================== */
+$("#today").textContent=new Date().toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+function ticker(){const items=WIRE.slice(0,10).map(w=>`<a href="${esc(w.url)}" rel="noopener">${esc(w.source)}: “${esc(w.title)}” ↗</a>`).join("");$("#tickrun").innerHTML=items+items}
+Promise.all([
+  fetch("data/wire.json").then(r=>r.ok?r.json():null).catch(()=>null),
+  fetch("data/images.json").then(r=>r.ok?r.json():null).catch(()=>null)
+]).then(([w,im])=>{
+  if(Array.isArray(w)&&w.length){const seen=new Set(w.map(x=>x.url));WIRE=[...w,...WIRE_SEED.filter(x=>!seen.has(x.url))].sort((a,b)=>b.date.localeCompare(a.date))}
+  if(im&&typeof im==="object") IMAGES=im;
+  ticker();render();
+});
+ticker();
+(document.fonts?document.fonts.ready:Promise.resolve()).then(render);
+</script>
+
+</body></html>
