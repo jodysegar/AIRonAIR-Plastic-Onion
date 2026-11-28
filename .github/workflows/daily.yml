@@ -22,6 +22,8 @@ jobs:
       - run: python scripts/wire_bot.py
       - run: python scripts/images.py
       - run: python scripts/build.py
+      - name: Story pages, archive, RSS feed and sitemap
+        run: node scripts/pages.js
       - run: python scripts/stats.py
       - name: Tell search engines and the Internet Archive
         run: python scripts/ping.py
@@ -30,6 +32,6 @@ jobs:
         run: |
           git config user.name "AIRonAIR bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data index.html
+          git add -A data index.html story feed.xml sitemap.xml
           git diff --cached --quiet || git commit -m "Daily wire update"
           git pull --rebase -q origin main && git push

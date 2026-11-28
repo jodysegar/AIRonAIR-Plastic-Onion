@@ -19,6 +19,7 @@ head = """<!doctype html>
 <meta property="og:image:alt" content="AI Reporting on AI Reporting: machines writing about people writing about machines">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://aironair.net/">
+<link rel="alternate" type="application/rss+xml" title="AI Reporting on AI Reporting" href="https://aironair.net/feed.xml">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AI Reporting on AI Reporting","url":"https://aironair.net/","description":"An AI-written live experiment reporting on AI journalism and the AI field."}</script>
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
 """
