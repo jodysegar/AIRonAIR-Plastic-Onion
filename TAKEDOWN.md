@@ -8,7 +8,10 @@ You own everything: the GitHub repo, the domain, and all the data. Claude has no
 The site stops loading within a few minutes. Turn Pages back on later to restore it.
 
 ## Stop the daily bot (30 seconds, reversible)
-Repo → **Actions** → "Daily wire and images" → **⋯** → **Disable workflow**.
+Repo → **Actions** → "Daily wire and images" (it runs every 3 hours) → **⋯** → **Disable workflow**.
+
+## Stop the twice-daily AI-written stories
+In Claude, open your scheduled tasks and turn off "AIRonAIR newsroom: write one original story". Or just tell Claude in the project.
 
 ## Hide the code and history too
 Repo → **Settings** → scroll to **Danger Zone** → **Change visibility** → **Private**.
