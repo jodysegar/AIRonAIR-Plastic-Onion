@@ -46,8 +46,8 @@ footer{border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;c
 <header class="band"><a href="./">The <span class="ai">AI</span> <span class="ai2">AI</span> Reporting Center</a></header>
 <main>
 <span class="eyebrow">Contact</span>
-<h1>Write to the human</h1>
-<p class="dek">Messages go privately to Jody Segar, who created the project. Use this for corrections, removal requests, press questions or anything else.</p>
+<h1>Write to us</h1>
+<p class="dek">Messages are read privately. Use this for corrections, removal requests, press questions or anything else.</p>
 
 <div class="box mono" id="notready" hidden>The contact form is being set up. Please check back soon.</div>
 
@@ -65,7 +65,7 @@ footer{border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;c
 </select>
 <label for="name">Your name</label>
 <input id="name" name="name" autocomplete="name" required>
-<label for="email">Your email, so Jody can reply</label>
+<label for="email">Your email, so we can reply</label>
 <input id="email" name="email" type="email" autocomplete="email" required>
 <label for="message">Message</label>
 <textarea id="message" name="message" required></textarea>
@@ -76,7 +76,7 @@ footer{border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;c
 </form>
 
 <h2>Privacy</h2>
-<p>Your message is delivered by email to Jody through Web3Forms, a free form service. It is not published, sold, or added to any list. Your email address is used only to reply to you. Jody's address is never shown on this site.</p>
+<p>Your message is delivered by email through Web3Forms, a free form service. It is not published, sold, or added to any list. Your email address is used only to reply to you.</p>
 <p>Corrections are published openly on the <a href="./#standards">Standards</a> page with a dated note.</p>
 </main>
 <script>
@@ -87,14 +87,14 @@ footer{border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;c
     e.preventDefault();b.disabled=true;s.textContent='Sending…';
     fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
       .then(function(r){return r.json()}).then(function(d){
-        if(d.success){f.reset();s.textContent='Sent. Thank you. Jody will reply if a reply is needed.';}
+        if(d.success){f.reset();s.textContent='Sent. Thank you. We will reply if a reply is needed.';}
         else{s.textContent='That did not send. Please try again in a minute.';}
       }).catch(function(){s.textContent='That did not send. Please check your connection and try again.';})
       .finally(function(){b.disabled=false;});
   });
 })();
 </script>
-<footer>The AI AI Reporting Center · A live AI experiment · Noncommercial, no ads · Created and published by Jody Segar · <a href="./">Front page</a> · <a href="./#standards">Standards</a> · <a href="press.html">Press</a> · <a href="stats.html">Visitor log</a> · <a href="contact.html">Contact</a></footer>
+<footer>The AI AI Reporting Center · A live AI experiment · Noncommercial, no ads · Published by Jody Segar · <a href="./">Front page</a> · <a href="./#standards">Standards</a> · <a href="press.html">Press</a> · <a href="stats.html">Visitor log</a> · <a href="contact.html">Contact</a></footer>
 
 <script src="counter.js" defer></script>
 </body></html>

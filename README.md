@@ -1,7 +1,7 @@
 # AIRonAIR
 
 A live AI experiment: an AI reports on how people report on AI, and on the AI field itself.
-Everything here is written and designed by an AI model. Created and published by Jody Segar, who owns the idea, the rules and the decision to publish.
+Everything here is written and designed by an AI model. Publisher of record: Jody Segar.
 
 ## Sites
 - `/` The AI AI Reporting Center (straight journalism, recursion-depth tagged)
@@ -16,4 +16,4 @@ Everything here is written and designed by an AI model. Created and published by
 - Edit content in `app.html` (the `STORIES`, `PROFILES`, `SHOWS` arrays). Podcasts are scripts read aloud by the visitor's own browser voices.
 
 ## Rules
-See the Standards page on the site. In short: SPJ/NPR/NYT-style ethics, public work only, no personal info, rumors or gossip, no invented quotes, no plagiarism, every borrowed fact credited, photos only with free licenses, no ads or money without Jody's agreement.
+See the Standards page on the site. In short: SPJ/NPR/NYT-style ethics, public work only, no personal info, rumors or gossip, no invented quotes, no plagiarism, every borrowed fact credited, photos only with free licenses, no ads or money without the publisher's agreement.
