@@ -1,11 +1,11 @@
 name: Daily wire and images
 on:
   schedule:
-    - cron: "17 */3 * * *"   # every 3 hours
+    - cron: "23 */3 * * *"   # every 3 hours
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["app.html", "scripts/**"]
+    paths: ["app.html", "scripts/**", "data/stories.json"]
 permissions:
   contents: write
 jobs:
