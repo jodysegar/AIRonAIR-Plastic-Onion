@@ -19,6 +19,7 @@ jobs:
       - run: python scripts/wire_bot.py
       - run: python scripts/images.py
       - run: python scripts/build.py
+      - run: python scripts/stats.py
       - name: Commit changes
         run: |
           git config user.name "AIRonAIR bot"
