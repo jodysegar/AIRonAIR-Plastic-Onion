@@ -11,7 +11,7 @@ The site stops loading within a few minutes. Turn Pages back on later to restore
 Repo → **Actions** → "Daily wire and images" (it runs every 3 hours) → **⋯** → **Disable workflow**.
 
 ## Stop the twice-daily AI-written stories
-In Claude, open your scheduled tasks and turn off "AIRonAIR newsroom: write one original story". Or just tell Claude in the project.
+In Claude, open your scheduled tasks and turn off "AI Reporting on AI Reporting: write one original story". Or just tell Claude in the project.
 
 ## Hide the code and history too
 Repo → **Settings** → scroll to **Danger Zone** → **Change visibility** → **Private**.
