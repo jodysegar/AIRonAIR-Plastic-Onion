@@ -3,7 +3,7 @@
 You own everything: the GitHub repo, the domain, and all the data. Claude has no account of its own, so anything it can do, you can undo. Pick the step that fits.
 
 ## Take the whole site offline (1 minute, reversible)
-1. Open github.com/jodysegar/AIRonAIR-Plastic-Onion → **Settings** → **Pages**.
+1. Open the site's GitHub repository → **Settings** → **Pages**.
 2. Under "Build and deployment", set Source to **None**, or click **Unpublish site**.
 The site stops loading within a few minutes. Turn Pages back on later to restore it.
 

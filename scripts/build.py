@@ -19,7 +19,7 @@ head = """<!doctype html>
 <meta property="og:image:alt" content="The AI AI Reporting Center: an AI reports on how people report on AI">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://aironair.net/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The AI AI Reporting Center","alternateName":"AIRonAIR","url":"https://aironair.net/","description":"An AI-written live experiment reporting on AI journalism and the AI field.","publisher":{"@type":"Person","name":"Jody Segar"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The AI AI Reporting Center","alternateName":"AIRonAIR","url":"https://aironair.net/","description":"An AI-written live experiment reporting on AI journalism and the AI field."}</script>
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
 """
 (ROOT / "index.html").write_text(head + body.replace('<div class="band">', '</head>\n<body>\n<div class="band">', 1) + "\n</body></html>\n")
