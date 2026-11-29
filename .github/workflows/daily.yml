@@ -1,7 +1,7 @@
 name: Daily wire and images
 on:
   schedule:
-    - cron: "23 */3 * * *"   # every 3 hours
+    - cron: "17 * * * *"   # hourly; GitHub often skips scheduled runs on quiet repos, so ask often
   workflow_dispatch:
   push:
     branches: [main]
