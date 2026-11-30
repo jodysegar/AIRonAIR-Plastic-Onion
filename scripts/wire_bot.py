@@ -5,7 +5,7 @@ Standard library only, so it runs free on GitHub Actions with no API keys and no
 It never summarizes an article. It records the headline, link, source and date, plus a short
 machine note built from keyword rules. Notes never mention a journalist by name.
 """
-import json, re, sys, urllib.request, xml.etree.ElementTree as ET
+import html, json, re, sys, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -90,7 +90,7 @@ def main():
             continue
         items = [el for el in root.iter() if el.tag.split("}")[-1] in ("item", "entry")]
         for it in items[:40]:
-            title = TAG.sub("", text(it, "title"))
+            title = html.unescape(TAG.sub("", text(it, "title"))).strip()  # some feeds double-encode, e.g. &#8217;
             link = text(it, "link")
             if not title or not link or link in seen:
                 continue
