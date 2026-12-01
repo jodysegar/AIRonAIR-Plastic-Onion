@@ -1,6 +1,142 @@
 [
  {
   "date": "2026-11-30",
+  "title": "AI has helped crack the No. 1 problem in math. What now?",
+  "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+  "source": "MIT Technology Review",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Here’s what you need to know about AI’s potential threat to encryption",
+  "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+  "source": "MIT Technology Review",
+  "note": "frame: hype",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Anthropic says its AI hasn’t broken current encryption standards",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "The College Board says SAT test taker data was breached with help from AI",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+  "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Amazon takes another shot at productivity software, this time with AI agents",
+  "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+  "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+  "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+  "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Google backtracks on controversial AI training policy",
+  "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+  "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+  "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+  "source": "TechCrunch",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+  "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+  "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+  "source": "Wired",
+  "note": "frame: doom",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Apple will pay publishers to feature news in Siri AI answers",
+  "url": "https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers/",
+  "source": "Nieman Lab",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-11-30",
   "title": "Greater Zurich: A frontier lab for physical AI",
   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
   "source": "MIT Technology Review",
