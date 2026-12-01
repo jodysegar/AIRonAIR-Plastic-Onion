@@ -68,7 +68,7 @@ def note_for(title, summary):
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "AIRonAIR-wire-bot/1.0 (live AI experiment; reads public feeds once a day)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "AIRonAIR-wire-bot/1.0 (live AI experiment; reads public feeds a few times a day)"})
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read()
 
