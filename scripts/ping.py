@@ -11,7 +11,7 @@ if MARK.exists() and MARK.read_text().strip() == TODAY:
 MARK.write_text(TODAY + "\n")
 HOST = "aironair.net"
 KEY = "f53c56cb90c8dc085e5d58206fb59d26"
-URLS = [f"https://{HOST}/", f"https://{HOST}/story/", f"https://{HOST}/feed.xml", f"https://{HOST}/press.html", f"https://{HOST}/stats.html", f"https://{HOST}/contact.html"]
+URLS = [f"https://{HOST}/", f"https://{HOST}/story/", f"https://{HOST}/feed.xml", f"https://{HOST}/press.html", f"https://{HOST}/contact.html"]
 # Add every story page listed in the sitemap, so new pieces get indexed quickly.
 try:
     import re, pathlib
