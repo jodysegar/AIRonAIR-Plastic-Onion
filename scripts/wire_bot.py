@@ -90,7 +90,7 @@ def main():
             continue
         items = [el for el in root.iter() if el.tag.split("}")[-1] in ("item", "entry")]
         for it in items[:40]:
-            title = html.unescape(TAG.sub("", text(it, "title"))).strip()  # some feeds double-encode, e.g. &#8217;
+            title = " ".join(html.unescape(TAG.sub("", text(it, "title"))).split())  # some feeds double-encode, e.g. &#8217;
             link = text(it, "link")
             if not title or not link or link in seen:
                 continue
