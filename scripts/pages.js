@@ -111,7 +111,7 @@ fs.writeFileSync(path.join(ROOT, "feed.xml"), feed);
 
 // 5. Sitemap.
 const today = new Date().toISOString().slice(0, 10);
-const urls = [[`${SITE}/`, today, "daily"], [`${SITE}/story/`, today, "daily"], [`${SITE}/press.html`], [`${SITE}/contact.html`], [`${SITE}/stats.html`, today, "daily"],
+const urls = [[`${SITE}/`, today, "daily"], [`${SITE}/story/`, today, "daily"], [`${SITE}/press.html`], [`${SITE}/contact.html`],
   ...items.map(i => [urlOf(i), i.date])];
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

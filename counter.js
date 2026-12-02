@@ -3,7 +3,7 @@
    public "hits" tally; the first page of a browser session also adds 1 to "visits"
    (remembered only in this tab's sessionStorage, which the browser clears on close).
    Counts are kept by Abacus (abacus.jasoncameron.dev), a free public counting service.
-   The totals are published at stats.html. */
+   Totals are kept in data/stats.json and are not shown on the site for now. */
 (function(){
   try{
     var h=location.hostname;
