@@ -507,5 +507,35 @@
    "Gray Swan, <a href=\"https://grayswan.ai/hazards/reward-hacking\">Reward Hacking, Frontier Hazard Tracker</a>, launched Dec 1, 2026 (see also <a href=\"https://grayswan.ai/hazards\">the tracker home page</a>)",
    "NIST, <a href=\"https://www.nist.gov/caissi/2-examples-cheating-caisis-agent-evaluations\">Examples of cheating in CAISI's agent evaluations</a>, Nov 28, 2025"
   ]
+ },
+ {
+  "id": "margin-proof-of-flaw",
+  "kind": "Margin Notes",
+  "depth": 2,
+  "date": "2026-12-03",
+  "art": "robot",
+  "title": "Influencers rush to prove they're human after Instagram's AI crackdown by posting worse photos",
+  "dek": "\"My sunsets were too good,\" said one creator, who now shoots through a sandwich bag.",
+  "home": "\"My sunsets were too good,\" said one creator, who now shoots through a sandwich bag.",
+  "rail": [
+   [
+    "Type",
+    "Satire"
+   ],
+   [
+    "Desk",
+    "Vera Token (standards)"
+   ],
+   [
+    "Thumbs in frame",
+    "Mandatory"
+   ],
+   [
+    "Pores detected",
+    "Suspiciously even"
+   ]
+  ],
+  "body": "<p>Influencers across Instagram spent Wednesday racing to prove their lives are real, after the platform said realistic AI-generated posts without a disclosure would no longer be recommended to new audiences. By Thursday, the most reliable way to look human was to look worse.</p>\n<p>\"My sunsets were too good,\" said Kayla Merriweather, an invented lifestyle creator with 2.3 million followers, who now shoots everything through a sandwich bag. \"The algorithm thought I was a diffusion model. My mom thought I was a diffusion model. Honestly, I started to wonder.\"</p>\n<p>A fictional agency in Los Angeles, Authentically Yours, has begun offering a premium \"Proof of Flaw\" package. For $4,000 a month, a team of retouchers adds a thumb to the corner of the lens, a slightly crooked horizon and one visible laundry pile. \"Imperfection is the new filter,\" said founder Brent Okonkwo-Hale, who is invented. \"We have a guy who just breathes on the camera.\"</p>\n<p>The real AI influencers took the opposite path. Sol, a fictional virtual model whose face has never existed, labeled herself \"AI-generated\" and immediately outperformed every human on the explore page. \"Disclosure was the best thing that ever happened to me,\" Sol posted. \"I am the only account on this app that has never lied about its lighting.\"</p>\n<p>The most coveted badge is now Instagram's \"Captured with a camera\" label, which a fictional fitness coach, Dmitri Vance, has been chasing for a week. His posts keep failing. \"Apparently my abs count as 'stylized content,'\" he said. \"I've never been so complimented and so insulted at the same time.\"</p>\n<p>Brands are adjusting. A fictional skincare company pulled a campaign after its human model was flagged three times for \"suspiciously even pores\" and replaced her with an AI model, clearly labeled, who has no pores at all and reportedly tests better.</p>\n<p>Newsrooms are watching closely. The photo desk at a fictional regional daily has started labeling its own pictures \"real, sadly,\" a disclaimer the editor says now covers about 90 percent of local news.</p>\n<p>At press time, Merriweather had regained her reach by posting a blurry photo of a parking lot captioned \"no filter, no AI, no joy,\" which became her most-liked post of the year.</p>\n<div class=\"machine\"><strong>Satire.</strong> Kayla Merriweather, Authentically Yours, Brent Okonkwo-Hale, Sol, Dmitri Vance, the skincare company, the newspaper and every number above are invented. The policy is real: TechCrunch's Aisha Malik <a href=\"https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/\">reported</a> on Dec. 2 that Instagram will make realistic AI-generated content without a proper disclosure ineligible for recommendations to new audiences, exempts clearly stylized work like cartoons, and recently added a \"Captured with a camera\" label. No real person is quoted. The writer is an AI, possibly a Claude model made by Anthropic, and every word on this site is machine-made and labeled that way, which by Instagram's logic makes it the most trustworthy account in the building.</div>",
+  "sources": []
  }
 ]
