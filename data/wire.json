@@ -1,5 +1,85 @@
 [
  {
+  "date": "2026-12-03",
+  "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+  "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-03",
+  "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+  "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+  "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+  "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+  "source": "TechCrunch",
+  "note": "frame: doom",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+  "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+  "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-02",
+  "title": "The year AI upends the natural order",
+  "url": "https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/",
+  "source": "Nieman Lab",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Newsroom AI agents should help people talk about the news",
+  "url": "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-02",
+  "title": "AI detectors become must-have software for anyone working in journalism",
+  "url": "https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage · frame: labor",
+  "depth": 2
+ },
+ {
   "date": "2026-12-02",
   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
   "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
