@@ -1,6 +1,30 @@
 [
  {
   "date": "2026-12-03",
+  "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-03",
+  "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+  "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Automating Local News",
+  "url": "https://www.cjr.org/analysis/automating-local-news-daily-citizen-portal-ai-driven-newsrooms.php",
+  "source": "Columbia Journalism Review",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-03",
   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
   "source": "TechCrunch",
