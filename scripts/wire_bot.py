@@ -27,6 +27,8 @@ FRAMES = [
 ]
 DISCLOSE = re.compile(r"\b(with the help of an AI|AI[- ]assisted|generated (by|with) AI|drafted with)\b", re.I)
 TAG = re.compile(r"<[^>]+>")
+# Section landing pages that some feeds emit as items (e.g. MIT Technology Review's "Research Reports").
+NOT_STORY = re.compile(r"^(research reports?|sponsored|newsletters?)$", re.I)
 
 
 def text(el, *names):
@@ -92,7 +94,7 @@ def main():
         for it in items[:40]:
             title = " ".join(html.unescape(TAG.sub("", text(it, "title"))).split())  # some feeds double-encode, e.g. &#8217;
             link = text(it, "link")
-            if not title or not link or link in seen:
+            if not title or not link or link in seen or NOT_STORY.match(title):
                 continue
             summary = TAG.sub("", text(it, "description", "summary"))[:600]
             # Even "AI" category feeds drift (games, gadgets), so every item must mention AI itself.
