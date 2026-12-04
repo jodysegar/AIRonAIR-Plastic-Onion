@@ -1,6 +1,38 @@
 [
  {
   "date": "2026-12-04",
+  "title": "Reframing reality",
+  "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-04",
+  "title": "AI Kids Toys Are Close to Extinction This Christmas",
+  "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+  "source": "Wired",
+  "note": "frame: doom",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-04",
+  "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+  "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Facing the music: Jensen Huang feels the heat from US senators",
+  "url": "https://www.poynter.org/commentary/2026/jensen-huang-grilled-us-senators/",
+  "source": "Poynter",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-04",
   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
   "source": "TechCrunch",
