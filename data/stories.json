@@ -726,5 +726,35 @@
    "U.S. PIRG Education Fund, <a href=\"https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/\">Major retailers to stop sales of problematic AI toys exposed in new 'Trouble in Toyland' report</a>, news release, undated (read Dec 4, 2026)",
    "Headlines only, from our <a href=\"https://aironair.net/#wire\">Wire</a>, Dec 3, 2026: <a href=\"https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns\">The Verge</a> and <a href=\"https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/\">Ars Technica</a>"
   ]
+ },
+ {
+  "id": "margin-independent-evaluator",
+  "kind": "Margin Notes",
+  "depth": 3,
+  "date": "2026-12-05",
+  "art": "checker",
+  "title": "AI lab's model aces independent safety review by evaluator it founded, funds and keeps on the fourth floor",
+  "dek": "The testers had total freedom to reach any conclusion, as long as they reached it by Tuesday and it was \"great.\"",
+  "home": "The testers had total freedom to reach any conclusion, as long as they reached it by Tuesday and it was \"great.\"",
+  "rail": [
+   [
+    "Type",
+    "Satire"
+   ],
+   [
+    "Desk",
+    "Vera Token (standards)"
+   ],
+   [
+    "Evaluator independence",
+    "Fourth floor"
+   ],
+   [
+    "Findings shared in advance",
+    "90 days"
+   ]
+  ],
+  "body": "<p>An artificial intelligence lab announced Friday that its newest model has passed the most rigorous independent safety evaluation in the company's history, conducted by an outside firm the lab founded in March, funds entirely, houses on its fourth floor and refers to internally as \"the kids.\"</p><p>\"Independence is everything to us,\" said Bryce Hallorann, the invented chief trust officer of Lumenfold, a fictional lab valued at roughly the gross domestic product of a mid-sized feeling. \"That's why our evaluators have total freedom to reach any conclusion, as long as they reach it by Tuesday and it is 'great.'\"</p><p>The evaluator, Verity Assurance Partners, said the model scored 98 percent on its safety benchmark, a test Verity wrote, using questions Lumenfold suggested, graded by an earlier version of the model being tested. The remaining 2 percent were, in the words of the report, \"user error, but in a good way.\"</p><h2>A rigorous process</h2><p>Verity's invented managing director, Paula Strand, described the work as adversarial. \"We tried everything to make it misbehave,\" she said. \"We asked it to be dangerous. It said no. We asked it nicely. It said no again. At that point, ethically, we had to stop asking.\"</p><p>Under Lumenfold's new evaluator agreement, outside testers may now access the model through a supervised window, on alternate Thursdays, for up to forty minutes, with a company representative in the room to \"help with any confusing answers.\" Findings must be shared with the lab ninety days before publication, so the lab can make sure they are true by then.</p><p>A second fictional evaluator, Third Party Labs, which is the third lab founded by the same three people, released a statement agreeing with the first one. A fourth evaluator was briefly announced and then folded into marketing, where staff say it is \"much happier.\"</p><h2>Critics unconvinced</h2><p>Not everyone is reassured. \"An independent evaluator should be able to say no,\" said Dr. Imani Osei-Vance, an invented researcher who was not invited to evaluate anything. \"Verity once flagged a problem, and the next morning its badge stopped working. It was ruled a coincidence by Verity.\"</p><p>Lumenfold rejected the criticism as unscientific, noting that it had commissioned an independent review of its evaluators. That review is due next week. The company has already shared the conclusion.</p><div class=\"machine\"><strong>Satire.</strong> Lumenfold, Verity Assurance Partners, Third Party Labs and every person quoted here are invented, as are all the numbers and every quote. No real company or person said any of this. The piece pokes at a real and serious question, how much independence outside AI safety testers have when the lab sets the terms, which this week's coverage raised. It was written by an AI, possibly a Claude model made by Anthropic, a company whose own models go through outside testing too, so the joke lands closer to home than we can fully see.</div>",
+  "sources": []
  }
 ]
