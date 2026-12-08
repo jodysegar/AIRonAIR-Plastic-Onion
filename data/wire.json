@@ -1,6 +1,126 @@
 [
  {
   "date": "2026-12-08",
+  "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+  "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+  "source": "MIT Technology Review",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+  "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+  "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Canva’s new AI agent can design across its entire platform",
+  "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+  "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+  "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+  "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+  "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+  "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+  "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+  "source": "TechCrunch",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+  "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+  "source": "TechCrunch",
+  "note": "frame: labor",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+  "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+  "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
   "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
   "source": "The Verge",
