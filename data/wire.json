@@ -1,5 +1,93 @@
 [
  {
+  "date": "2026-12-08",
+  "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+  "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+  "source": "The Verge",
+  "note": "frame: labor",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "The Verge’s 2026 in review",
+  "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+  "source": "The Verge",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-08",
+  "title": "New York Times sues SpaceX over Grok copyright infringement",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+  "source": "The Verge",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+  "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Nori launches an AI agent to help families manage their everyday lives",
+  "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Nvidia keeps finding out about chip diversion from journalists",
+  "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+  "source": "TechCrunch",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Roblox brings its AI game creation tool Build to the US",
+  "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+  "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+  "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+  "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-08",
+  "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+  "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
   "date": "2026-12-07",
   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
