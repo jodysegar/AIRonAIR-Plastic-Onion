@@ -22,7 +22,7 @@ FRAMES = [
     ("hype", re.compile(r"\b(revolution\w*|game[- ]chang\w*|breakthrough|transform\w*|supercharg\w*)\b", re.I)),
     ("money", re.compile(r"\b(billion|valuation|funding|IPO|revenue|investors?)\b", re.I)),
     ("labor", re.compile(r"\b(jobs?|layoffs?|workers?|unions?)\b", re.I)),
-    ("law", re.compile(r"\b(lawsuit|copyright|regulat\w*|court|bill|senate|EU AI Act)\b", re.I)),
+    ("law", re.compile(r"\b(lawsuits?|sues?|sued|suing|copyright|regulat\w*|court|bill|senate|EU AI Act)\b", re.I)),
     ("realism", re.compile(r"\b(realis\w*|pragmati\w*)\b", re.I)),
 ]
 DISCLOSE = re.compile(r"\b(with the help of an AI|AI[- ]assisted|generated (by|with) AI|drafted with)\b", re.I)
