@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-10",
+  "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+  "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-10",
   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
   "source": "TechCrunch",
@@ -2390,13 +2398,5 @@
   "source": "Ars Technica",
   "note": "no frame detected",
   "depth": 1
- },
- {
-  "date": "2026-11-18",
-  "title": "After gutting newsrooms, McClatchy plans to rebuild itself around AI",
-  "url": "https://www.niemanlab.org/2026/11/after-gutting-newsrooms-mcclatchy-plans-to-rebuild-itself-around-ai/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
  }
 ]
