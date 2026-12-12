@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "wire.json"
 FEEDS = json.loads((ROOT / "scripts" / "feeds.json").read_text())
 
-AI = re.compile(r"\b(AI|A\.I\.|artificial intelligence|chatbots?|LLMs?|large language models?|ChatGPT|OpenAI|Anthropic|Claude|Gemini|Copilot|DeepMind|Mistral|Llama|Grok|xAI|Nvidia|GPUs?|machine learning|neural|generative|deepfakes?|agents?|agentic|vibe[- ]cod\w*|humanoid|robots?|data cent(er|re)s?)\b", re.I)
+AI = re.compile(r"\b(AI|A\.I\.|artificial intelligence|chatbots?|LLMs?|large language models?|ChatGPT|OpenAI|Anthropic|Claude|Gemini|Copilot|DeepMind|Mistral|Llama|Grok|xAI|Nvidia|GPUs?|machine learning|neural|generative|deepfakes?|(?:autonomous|coding|software|browser|shopping) agents?|agentic|vibe[- ]cod\w*|humanoid|robots?|data cent(er|re)s?)\b", re.I)
 META = re.compile(r"\b(journalis\w*|newsrooms?|reporters?|news publishers?|news outlets?|news media|media coverage|press coverage|editors?-in-chief|podcasts?)\b", re.I)
 FRAMES = [
     ("inevitability", re.compile(r"\b(inevitab\w*|unstoppable|no turning back|here to stay)\b", re.I)),
