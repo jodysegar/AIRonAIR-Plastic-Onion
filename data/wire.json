@@ -1,5 +1,85 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+  "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-11",
+  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-11",
+  "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+  "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+  "source": "TechCrunch",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-11",
+  "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+  "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+  "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Let’s stop waiting for good journalism to save journalism",
+  "url": "https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage · frame: doom, labor",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-11",
+  "title": "The news industry will stop worrying and learn to love AI slop",
+  "url": "https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/",
+  "source": "Nieman Lab",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Small newsrooms will redefine what AI literacy means for them",
+  "url": "https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-11",
+  "title": "AI will make the best journalists even more essential",
+  "url": "https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
   "date": "2026-12-11",
   "title": "Elizabeth Warren is sharpening her knives for the AI industry",
   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
@@ -2316,86 +2396,6 @@
   "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
   "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
   "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-25",
-  "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-  "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-25",
-  "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-  "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-25",
-  "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-  "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-25",
-  "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-  "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-25",
-  "title": "AI is making Black Friday scams harder to spot. Here’s what to look for.",
-  "url": "https://www.poynter.org/fact-checking/2026/how-to-spot-fake-black-friday-scam-deals/",
-  "source": "Poynter",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-24",
-  "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-  "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-  "source": "The Verge",
-  "note": "frame: labor",
-  "depth": 1
- },
- {
-  "date": "2026-11-24",
-  "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-  "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-24",
-  "title": "Tidal will start banning AI-generated music next month",
-  "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-24",
-  "title": "What's going on with the Riemann hypothesis?",
-  "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-  "source": "Ars Technica",
-  "note": "AI assistance disclosed",
-  "depth": 3
- },
- {
-  "date": "2026-11-24",
-  "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
-  "url": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
-  "source": "Ars Technica",
   "note": "no frame detected",
   "depth": 1
  }
