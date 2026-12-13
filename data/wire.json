@@ -1,6 +1,62 @@
 [
  {
   "date": "2026-12-12",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-12",
+  "title": "OpenAI’s new water and power numbers are missing the big picture",
+  "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-12",
+  "title": "AI fan films have none of their low-budget predecessors’ human charm",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+  "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-12",
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+  "source": "TechCrunch",
+  "note": "frame: money",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-12",
+  "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+  "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-12",
+  "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+  "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-12",
   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
   "source": "TechCrunch",
@@ -2340,62 +2396,6 @@
   "title": "AI may soon change what it means to be a theoretical physicist",
   "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
   "source": "Ars Technica",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-25",
-  "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-  "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-25",
-  "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-  "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-25",
-  "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-  "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-25",
-  "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-  "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-25",
-  "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-  "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-  "source": "TechCrunch",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-11-25",
-  "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-  "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-25",
-  "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-  "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-  "source": "TechCrunch",
   "note": "no frame detected",
   "depth": 1
  }
