@@ -1,6 +1,94 @@
 [
  {
   "date": "2026-12-14",
+  "title": "Gemini AI is getting a Muse-like agentic makeover",
+  "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+  "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+  "source": "The Verge",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-14",
+  "title": "The free Gemini Agent begins rolling out in Gemini app today",
+  "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Google’s new Gemini agent takes on Muse and Instinct",
+  "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Google Takes on Meta’s Muse With Gemini Agent",
+  "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Newsroom leaders will blame AI for a crisis they built themselves",
+  "url": "https://www.niemanlab.org/2026/12/newsroom-leaders-will-blame-ai-for-a-crisis-they-built-themselves/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-14",
+  "title": "AI agents will write more of our news",
+  "url": "https://www.niemanlab.org/2026/12/ai-agents-will-write-more-of-our-news/",
+  "source": "Nieman Lab",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-14",
+  "title": "The most ambitious journalism of the AI era will be software",
+  "url": "https://www.niemanlab.org/2026/12/the-most-ambitious-journalism-of-the-ai-era-will-be-software/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-14",
+  "title": "To stay ahead of AI, news will need to take new shapes",
+  "url": "https://www.niemanlab.org/2026/12/to-stay-ahead-of-ai-news-will-need-to-take-new-shapes/",
+  "source": "Nieman Lab",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-14",
+  "title": "AI comes for the mission",
+  "url": "https://www.niemanlab.org/2026/12/ai-comes-for-the-mission/",
+  "source": "Nieman Lab",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-14",
+  "title": "We finally realize that journalism is a viable business model — and act like it",
+  "url": "https://www.niemanlab.org/2026/12/we-finally-realize-that-journalism-is-a-viable-business-model-and-act-like-it/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-14",
   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
   "source": "MIT Technology Review",
@@ -2307,94 +2395,6 @@
   "date": "2026-11-30",
   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
   "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-29",
-  "title": "Jensen Huang scheduled to testify before Congress this week",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-29",
-  "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-  "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-28",
-  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-  "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-28",
-  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-  "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-28",
-  "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-  "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-27",
-  "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-  "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-27",
-  "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-  "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-26",
-  "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-  "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-  "source": "The Verge",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-11-26",
-  "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-  "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-26",
-  "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-  "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-26",
-  "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-  "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
   "source": "Wired",
   "note": "no frame detected",
   "depth": 1
