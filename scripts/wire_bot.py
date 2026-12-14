@@ -97,8 +97,10 @@ def main():
             if not title or not link or link in seen or NOT_STORY.match(title):
                 continue
             summary = TAG.sub("", text(it, "description", "summary"))[:600]
-            # Even "AI" category feeds drift (games, gadgets), so every item must mention AI itself.
-            if not AI.search(f"{title} {summary}"):
+            # Even "AI" category feeds drift (games, gadgets), so every item must mention AI itself:
+            # in the title, or at least twice in the summary (one passing mention let in off-topic
+            # items such as scam-alert tools and a cryptography explainer).
+            if not AI.search(title) and len(AI.findall(summary)) < 2:
                 continue
             d = parse_date(text(it, "pubDate", "published", "updated", "date"))
             if not d or d < cutoff:
