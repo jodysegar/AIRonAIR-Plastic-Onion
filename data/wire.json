@@ -1,6 +1,126 @@
 [
  {
   "date": "2026-12-15",
+  "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Public’s new trading platform is built around AI",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "In 2026, AI entertainment was still too sloppy for its own good",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+  "source": "The Verge",
+  "note": "frame: hype",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+  "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Nvidia reportedly pauses AI chip shipments to China",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+  "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+  "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Claude now lets you create widgets on iOS and Android",
+  "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+  "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "The most valuable newsroom AI skill in 2027? Knowing when to push back",
+  "url": "https://www.niemanlab.org/2026/12/the-most-valuable-newsroom-ai-skill-in-2027-knowing-when-to-push-back/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-15",
+  "title": "AI money will put newsroom independence to the test",
+  "url": "https://www.niemanlab.org/2026/12/ai-money-will-put-newsroom-independence-to-the-test/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Newsrooms lean into choice in the face of AI",
+  "url": "https://www.niemanlab.org/2026/12/newsrooms-lean-into-choice-in-the-face-of-ai/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-15",
+  "title": "The danger of anthropomorphizing “AI”",
+  "url": "https://www.niemanlab.org/2026/12/the-danger-of-anthropomorphizing-ai/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-15",
+  "title": "AI has its COVID moment",
+  "url": "https://www.niemanlab.org/2026/12/ai-has-its-covid-moment/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-15",
   "title": "AI taught robots to think. Now they need to learn to move.",
   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
   "source": "MIT Technology Review",
@@ -2276,126 +2396,6 @@
   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
   "source": "Ars Technica",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Amazon takes another shot at productivity software, this time with AI agents",
-  "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-  "source": "Ars Technica",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-  "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-  "source": "Ars Technica",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-  "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-  "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Google backtracks on controversial AI training policy",
-  "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-  "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-  "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-  "source": "TechCrunch",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-  "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-  "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-  "source": "Wired",
-  "note": "frame: doom",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Apple will pay publishers to feature news in Siri AI answers",
-  "url": "https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers/",
-  "source": "Nieman Lab",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Greater Zurich: A frontier lab for physical AI",
-  "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-  "source": "MIT Technology Review",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-  "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-  "source": "The Verge",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-11-30",
-  "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-  "source": "The Verge",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-  "source": "The Verge",
   "note": "no frame detected",
   "depth": 1
  }
