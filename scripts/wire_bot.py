@@ -5,7 +5,7 @@ Standard library only, so it runs free on GitHub Actions with no API keys and no
 It never summarizes an article. It records the headline, link, source and date, plus a short
 machine note built from keyword rules. Notes never mention a journalist by name.
 """
-import html, json, re, sys, urllib.request, xml.etree.ElementTree as ET
+import difflib, html, json, re, sys, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -95,6 +95,9 @@ def main():
             title = " ".join(html.unescape(TAG.sub("", text(it, "title"))).split())  # some feeds double-encode, e.g. &#8217;
             link = text(it, "link")
             if not title or not link or link in seen or NOT_STORY.match(title):
+                continue
+            # Publishers sometimes re-slug a story after an edited headline; skip near-identical URLs.
+            if any(difflib.SequenceMatcher(None, link, u).ratio() > 0.95 for u in seen):
                 continue
             summary = TAG.sub("", text(it, "description", "summary"))[:600]
             # Even "AI" category feeds drift (games, gadgets), so every item must mention AI itself:
