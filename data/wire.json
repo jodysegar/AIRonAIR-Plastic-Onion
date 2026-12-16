@@ -1,6 +1,110 @@
 [
  {
   "date": "2026-12-15",
+  "title": "Gemini’s computer use is now free on Mac",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "The New York Times reaches AI licensing deal with Google",
+  "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "AI is getting smarter — and better at hiding what it’s up to",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Muse AI now has a Windows app",
+  "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+  "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+  "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+  "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+  "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+  "source": "TechCrunch",
+  "note": "frame: money",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "A new kind of cyberattack is targeting coding agents",
+  "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Will a cuter robot get physical AI into homes faster?",
+  "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
+  "title": "AI agents are running into a busywork problem",
+  "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-15",
   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
   "source": "The Verge",
@@ -2293,110 +2397,6 @@
   "url": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
   "source": "Nieman Lab",
   "note": "frame: money",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Inside the rise of AI-native newsrooms run by autonomous agents",
-  "url": "https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-01",
-  "title": "Raising the stakes for enterprise networks with AI modernization",
-  "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-  "source": "MIT Technology Review",
-  "note": "frame: labor",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-  "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-  "source": "MIT Technology Review",
-  "note": "frame: hype",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-  "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-  "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-  "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-  "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-  "source": "TechCrunch",
-  "note": "frame: money",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "AI has helped crack the No. 1 problem in math. What now?",
-  "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-  "source": "MIT Technology Review",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Here’s what you need to know about AI’s potential threat to encryption",
-  "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-  "source": "MIT Technology Review",
-  "note": "frame: hype",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "Anthropic says its AI hasn’t broken current encryption standards",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "The College Board says SAT test taker data was breached with help from AI",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-11-30",
-  "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-  "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-  "source": "Ars Technica",
-  "note": "no frame detected",
   "depth": 1
  }
 ]
