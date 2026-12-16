@@ -1,5 +1,197 @@
 [
  {
+  "date": "2026-12-16",
+  "title": "Modernizing enterprise infrastructure for AI",
+  "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "source": "MIT Technology Review",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Making data security an advantage in the AI era",
+  "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "source": "MIT Technology Review",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "OpenAI thinks AI agents need to get simpler",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Photoshop and Lightroom will let you disable generative AI",
+  "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+  "source": "The Verge",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "AI shopping is glitchy, messy, and maybe great for business",
+  "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+  "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+  "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+  "source": "Ars Technica",
+  "note": "frame: money",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+  "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+  "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+  "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+  "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+  "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+  "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Readers will reject AI-pilled news orgs",
+  "url": "https://www.niemanlab.org/2026/12/readers-will-reject-ai-pilled-news-orgs/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Agentic wallets will open a new market for journalism",
+  "url": "https://www.niemanlab.org/2026/12/agentic-wallets-will-open-a-new-market-for-journalism/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-16",
+  "title": "The job AI can’t take: local reporter",
+  "url": "https://www.niemanlab.org/2026/12/the-job-ai-cant-take-local-reporter/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage · frame: labor",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Publishers can band together in the AI-mediated information universe — and win",
+  "url": "https://www.niemanlab.org/2026/12/publishers-can-band-together-in-the-ai-mediated-information-universe-and-win/",
+  "source": "Nieman Lab",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "There will be big news about publishers and AI",
+  "url": "https://www.niemanlab.org/2026/12/there-will-be-big-news-about-publishers-and-ai/",
+  "source": "Nieman Lab",
+  "note": "frame: hype",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "AI can’t replace this",
+  "url": "https://www.niemanlab.org/2026/12/ai-cant-replace-this/",
+  "source": "Nieman Lab",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Bots will decide what we see, but 2027 will reveal who’s willing to pay for the truth",
+  "url": "https://www.niemanlab.org/2026/12/bots-will-decide-what-we-see-but-2027-will-reveal-whos-willing-to-pay-for-the-truth/",
+  "source": "Nieman Lab",
+  "note": "coverage about coverage · frame: hype",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Collaborative AI is coming",
+  "url": "https://www.niemanlab.org/2026/12/collaborative-ai-is-coming/",
+  "source": "Nieman Lab",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Public media, local news, and AI regulation: the three streams should converge",
+  "url": "https://www.niemanlab.org/2026/12/public-media-local-news-and-ai-regulation-the-three-streams-should-converge/",
+  "source": "Nieman Lab",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
   "date": "2026-12-15",
   "title": "Gemini’s computer use is now free on Mac",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
@@ -2205,198 +2397,6 @@
   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
   "source": "MIT Technology Review",
   "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Google will allow you to opt out of AI training without losing your search history",
-  "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Anthropic seemed poised to end privacy — then its research dropped",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-  "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Muse Charm launches this week, and it’s going on sale today",
-  "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-  "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-  "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-  "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-  "source": "Ars Technica",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "The unfolding Jensen Huang scandal: a timeline",
-  "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "You can now use Claude by talking to your Apple Watch",
-  "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-  "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-  "source": "TechCrunch",
-  "note": "frame: money",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-  "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "There’s a lot of open-source robotics data all of a sudden",
-  "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-  "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-  "source": "TechCrunch",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Meta’s Muse Charm is officially on sale",
-  "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-  "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-  "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-  "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-  "source": "TechCrunch",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Google expands its tools for publishers as search traffic dries up",
-  "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Huang defends China chip strategy, denies national security violations",
-  "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-  "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-  "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-  "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-  "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-01",
-  "title": "Newsletters kept alive by death-of-newsletters discourse",
-  "url": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
-  "source": "Nieman Lab",
-  "note": "frame: money",
   "depth": 1
  }
 ]
