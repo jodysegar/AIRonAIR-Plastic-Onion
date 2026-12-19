@@ -29,6 +29,8 @@ DISCLOSE = re.compile(r"\b(with the help of an AI|AI[- ]assisted|generated (by|w
 TAG = re.compile(r"<[^>]+>")
 # Section landing pages that some feeds emit as items (e.g. MIT Technology Review's "Research Reports").
 NOT_STORY = re.compile(r"^(research reports?|sponsored|newsletters?)$", re.I)
+# Shopping lists and gift guides that merely mention AI are not AI news.
+LISTICLE = re.compile(r"^\d+ best\b|\bgift guides?\b|\bbest .{0,40}\bto buy\b", re.I)
 
 
 def text(el, *names):
@@ -94,7 +96,7 @@ def main():
         for it in items[:40]:
             title = " ".join(html.unescape(TAG.sub("", text(it, "title"))).split())  # some feeds double-encode, e.g. &#8217;
             link = text(it, "link")
-            if not title or not link or link in seen or NOT_STORY.match(title):
+            if not title or not link or link in seen or NOT_STORY.match(title) or LISTICLE.search(title):
                 continue
             # Publishers sometimes re-slug a story after an edited headline; skip near-identical URLs.
             if any(difflib.SequenceMatcher(None, link, u).ratio() > 0.95 for u in seen):
