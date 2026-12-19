@@ -1,6 +1,38 @@
 [
  {
   "date": "2026-12-18",
+  "title": "ChatGPT’s Skydive voice control is now on Windows",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+  "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+  "source": "Ars Technica",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-18",
+  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+  "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "source": "TechCrunch",
+  "note": "frame: doom, money",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-18",
+  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-18",
   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
   "source": "TechCrunch",
@@ -2364,38 +2396,6 @@
   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
   "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
   "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-04",
-  "title": "Facing the music: Jensen Huang feels the heat from US senators",
-  "url": "https://www.poynter.org/commentary/2026/jensen-huang-grilled-us-senators/",
-  "source": "Poynter",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-04",
-  "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-  "source": "TechCrunch",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-12-03",
-  "title": "Rethinking governance for AI at scale",
-  "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-  "source": "MIT Technology Review",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-03",
-  "title": "Building for two complementary modes of AI work",
-  "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-  "source": "MIT Technology Review",
   "note": "no frame detected",
   "depth": 1
  }
