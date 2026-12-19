@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "Of course AI can’t make GTA VI",
+  "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-19",
+  "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+  "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
   "date": "2026-12-18",
   "title": "ChatGPT’s Skydive voice control is now on Windows",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
@@ -2380,22 +2396,6 @@
   "title": "Reframing reality",
   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
   "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-04",
-  "title": "AI Kids Toys Are Close to Extinction This Christmas",
-  "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-  "source": "Wired",
-  "note": "frame: doom",
-  "depth": 1
- },
- {
-  "date": "2026-12-04",
-  "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-  "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-  "source": "Wired",
   "note": "no frame detected",
   "depth": 1
  }
