@@ -84,6 +84,8 @@ def main():
             old = json.loads(OUT.read_text())
         except Exception:
             old = []
+    # Apply the skip rules to items saved before a rule existed, so a stale listicle drops out.
+    old = [w for w in old if not (NOT_STORY.match(w["title"]) or LISTICLE.search(w["title"]))]
     seen = {w["url"] for w in old}
     new, cutoff = [], datetime.now(timezone.utc) - timedelta(days=14)
     for feed in FEEDS:
