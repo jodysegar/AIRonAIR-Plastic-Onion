@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-20",
+  "title": "‘Dune’ director says ‘there’s no AI in the film’",
+  "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-20",
   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
   "source": "TechCrunch",
@@ -2390,13 +2398,5 @@
   "source": "TechCrunch",
   "note": "frame: money",
   "depth": 1
- },
- {
-  "date": "2026-12-04",
-  "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-  "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-  "source": "The Verge",
-  "note": "coverage about coverage · frame: law",
-  "depth": 2
  }
 ]
