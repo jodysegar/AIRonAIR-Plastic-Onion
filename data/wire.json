@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-20",
+  "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+  "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-20",
+  "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+  "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-20",
   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
   "source": "The Verge",
@@ -2382,21 +2398,5 @@
   "source": "The Verge",
   "note": "coverage about coverage · frame: law",
   "depth": 2
- },
- {
-  "date": "2026-12-04",
-  "title": "Ars Live: How to make sure AI benefits society",
-  "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-  "source": "Ars Technica",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-12-04",
-  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-  "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
  }
 ]
