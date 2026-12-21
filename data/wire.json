@@ -1,6 +1,46 @@
 [
  {
   "date": "2026-12-21",
+  "title": "When we look at AI all we see is ourselves",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+  "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+  "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Why People Hate Data Centers This Time Around",
+  "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+  "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
   "source": "TechCrunch",
@@ -2356,46 +2396,6 @@
   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
   "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-05",
-  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-  "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-05",
-  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-  "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-05",
-  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-  "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-05",
-  "title": "Jensen Huang does not recall",
-  "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-05",
-  "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-  "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-  "source": "Wired",
   "note": "no frame detected",
   "depth": 1
  }
