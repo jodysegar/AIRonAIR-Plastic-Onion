@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+  "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-20",
+  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
   "date": "2026-12-20",
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -2381,22 +2397,6 @@
   "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
   "source": "Wired",
   "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-05",
-  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-05",
-  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-  "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-  "source": "TechCrunch",
-  "note": "frame: money",
   "depth": 1
  }
 ]
