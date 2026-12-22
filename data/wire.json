@@ -1,6 +1,94 @@
 [
  {
   "date": "2026-12-21",
+  "title": "Why biologists sense an AI reckoning ahead",
+  "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+  "source": "MIT Technology Review",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Nvidia scandal propels Congress to crack down on chip exports",
+  "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Anthropic debuts new models with controversial restrictions on AI research",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+  "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "When AI can outthink us, what still makes humans special?",
+  "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Robots build solar farms as US solar power growth faces labor shortage",
+  "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+  "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+  "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+  "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+  "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-21",
   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
   "source": "The Verge",
@@ -2310,93 +2398,5 @@
   "source": "Ars Technica",
   "note": "AI assistance disclosed",
   "depth": 3
- },
- {
-  "date": "2026-12-07",
-  "title": "Instinct and DoorDash team up for agent-led deliveries",
-  "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-07",
-  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-  "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-  "source": "TechCrunch",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-12-07",
-  "title": "Suno wants to redefine what counts as AI-generated music with new label",
-  "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-07",
-  "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-  "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-07",
-  "title": "AI isn’t just a tool. It’s a team sport.",
-  "url": "https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-07",
-  "title": "Reality bites",
-  "url": "https://www.niemanlab.org/2026/12/reality-bites/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-07",
-  "title": "News orgs steer AI development away from Big Tech’s capture",
-  "url": "https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/",
-  "source": "Nieman Lab",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-07",
-  "title": "Newsrooms will go offline to AI-proof their audience strategy",
-  "url": "https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-07",
-  "title": "McClatchy threatens Idaho and Washington reporters with disciplinary action if they don’t use AI",
-  "url": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/",
-  "source": "Poynter",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-07",
-  "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-  "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-  "source": "Ars Technica",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-07",
-  "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-  "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-  "source": "MIT Technology Review",
-  "note": "no frame detected",
-  "depth": 1
  }
 ]
