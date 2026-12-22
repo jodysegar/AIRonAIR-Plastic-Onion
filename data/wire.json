@@ -1,5 +1,45 @@
 [
  {
+  "date": "2026-12-22",
+  "title": "AI in science: 5 existential questions, answered",
+  "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+  "source": "MIT Technology Review",
+  "note": "frame: doom",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+  "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+  "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+  "source": "TechCrunch",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+  "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
   "date": "2026-12-21",
   "title": "Why biologists sense an AI reckoning ahead",
   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -2358,29 +2398,5 @@
   "source": "Wired",
   "note": "no frame detected",
   "depth": 1
- },
- {
-  "date": "2026-12-07",
-  "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-  "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-  "source": "MIT Technology Review",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-07",
-  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-07",
-  "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-  "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-  "source": "Ars Technica",
-  "note": "AI assistance disclosed",
-  "depth": 3
  }
 ]
