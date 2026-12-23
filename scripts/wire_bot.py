@@ -27,8 +27,9 @@ FRAMES = [
 ]
 DISCLOSE = re.compile(r"\b(with the help of an AI|AI[- ]assisted|generated (by|with) AI|drafted with)\b", re.I)
 TAG = re.compile(r"<[^>]+>")
-# Section landing pages that some feeds emit as items (e.g. MIT Technology Review's "Research Reports").
-NOT_STORY = re.compile(r"^(research reports?|sponsored|newsletters?)$", re.I)
+# Section landing pages that some feeds emit as items (e.g. MIT Technology Review's "Research Reports"
+# or The Verge's year-in-review hub).
+NOT_STORY = re.compile(r"^(research reports?|sponsored|newsletters?|the verge['’]s \d{4} in review)$", re.I)
 # Shopping lists and gift guides that merely mention AI are not AI news.
 LISTICLE = re.compile(r"^\d+ best\b|\bgift guides?\b|\bbest .{0,40}\bto buy\b", re.I)
 
