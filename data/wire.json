@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-23",
+  "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Claude is refusing to do a ton of math now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Friend’s AI pendant is now $999 per month",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-23",
+  "title": "This $99 phone has a vibe-codable OS",
+  "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-23",
+  "title": "US AI regulations, from principles to (a lack of) actions",
+  "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+  "source": "Ars Technica",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-23",
+  "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+  "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
   "date": "2026-12-22",
   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -2342,53 +2398,5 @@
   "source": "TechCrunch",
   "note": "frame: labor",
   "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-  "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-  "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-  "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-  "source": "The Verge",
-  "note": "frame: labor",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "New York Times sues SpaceX over Grok copyright infringement",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-  "source": "The Verge",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Nori launches an AI agent to help families manage their everyday lives",
-  "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Nvidia keeps finding out about chip diversion from journalists",
-  "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-  "source": "TechCrunch",
-  "note": "coverage about coverage",
-  "depth": 2
  }
 ]
