@@ -1,6 +1,30 @@
 [
  {
   "date": "2026-12-23",
+  "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+  "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-23",
   "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
   "source": "The Verge",
@@ -2373,30 +2397,6 @@
   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
   "source": "Ars Technica",
   "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-  "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-  "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-  "source": "TechCrunch",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-08",
-  "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-  "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-  "source": "TechCrunch",
-  "note": "frame: labor",
   "depth": 1
  }
 ]
