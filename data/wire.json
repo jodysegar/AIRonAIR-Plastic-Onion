@@ -1,6 +1,38 @@
 [
  {
   "date": "2026-12-24",
+  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-24",
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "source": "The Verge",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-24",
+  "title": "The night sky is not your server farm",
+  "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-24",
+  "title": "Popular to-do app Things now works with ChatGPT and Claude",
+  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-24",
   "title": "AI is giving people an extreme case of future shock",
   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
   "source": "MIT Technology Review",
@@ -2364,38 +2396,6 @@
   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
   "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Canva’s new AI agent can design across its entire platform",
-  "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-  "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-  "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-  "source": "Ars Technica",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-  "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-  "source": "Ars Technica",
   "note": "no frame detected",
   "depth": 1
  }
