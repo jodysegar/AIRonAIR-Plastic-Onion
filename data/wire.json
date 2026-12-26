@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-26",
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "source": "TechCrunch",
+  "note": "frame: money, labor",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-26",
   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
   "source": "Wired",
@@ -2382,21 +2398,5 @@
   "source": "Nieman Lab",
   "note": "coverage about coverage",
   "depth": 2
- },
- {
-  "date": "2026-12-08",
-  "title": "Journalism will confront its crisis of imagination",
-  "url": "https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-08",
-  "title": "Subscriptions in a world of agents",
-  "url": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
-  "source": "Nieman Lab",
-  "note": "frame: labor",
-  "depth": 1
  }
 ]
