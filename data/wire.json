@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-26",
+  "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+  "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
   "date": "2026-12-25",
   "title": "2026 was the year AI pace-quitting became a thing",
   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -2389,14 +2397,6 @@
   "url": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
   "source": "Nieman Lab",
   "note": "frame: labor",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-  "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-  "source": "MIT Technology Review",
-  "note": "no frame detected",
   "depth": 1
  }
 ]
