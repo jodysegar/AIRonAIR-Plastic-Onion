@@ -18,7 +18,7 @@ AI = re.compile(r"\b(AI|A\.I\.|artificial intelligence|chatbots?|LLMs?|large lan
 META = re.compile(r"\b(journalis\w*|newsrooms?|reporters?|news publishers?|news outlets?|news media|media coverage|press coverage|New York Times (?:story|article|report|op-ed|essay)|editors?-in-chief|podcasts?)\b", re.I)
 FRAMES = [
     ("inevitability", re.compile(r"\b(inevitab\w*|unstoppable|no turning back|here to stay)\b", re.I)),
-    ("doom", re.compile(r"\b(doom\w*|extinction|existential|catastroph\w*|apocalyp\w*)\b", re.I)),
+    ("doom", re.compile(r"\b(doom\w*|extinction|existential(?! questions?)|catastroph\w*|apocalyp\w*)\b", re.I)),
     ("hype", re.compile(r"\b(revolution\w*|game[- ]chang\w*|breakthrough|transform\w*|supercharg\w*)\b", re.I)),
     ("money", re.compile(r"\b(billion|valuation|funding|IPO|revenue|investors?)\b", re.I)),
     ("labor", re.compile(r"\b(jobs?|layoffs?|workers?|unions?)\b", re.I)),
