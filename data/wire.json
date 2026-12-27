@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-27",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-27",
   "title": "Vibe Printing Is the Future of Manufacturing",
   "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
   "source": "Wired",
@@ -2389,14 +2397,6 @@
   "url": "https://www.niemanlab.org/2026/12/shattered-is-a-choice/",
   "source": "Nieman Lab",
   "note": "coverage about coverage · frame: money",
-  "depth": 2
- },
- {
-  "date": "2026-12-08",
-  "title": "The future of news is funnier",
-  "url": "https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
   "depth": 2
  }
 ]
