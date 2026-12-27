@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-27",
+  "title": "Vibe Printing Is the Future of Manufacturing",
+  "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-27",
+  "title": "It’s Official. I’m a Widget Guy Now",
+  "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
   "date": "2026-12-26",
   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -2379,22 +2395,6 @@
   "date": "2026-12-08",
   "title": "The future of news is funnier",
   "url": "https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-08",
-  "title": "Young reporters will find their sources outside the journalism bubble",
-  "url": "https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-08",
-  "title": "Newsrooms will plan tools the way they plan content",
-  "url": "https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/",
   "source": "Nieman Lab",
   "note": "coverage about coverage",
   "depth": 2
