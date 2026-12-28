@@ -1,6 +1,38 @@
 [
  {
   "date": "2026-12-28",
+  "title": "The year AI broke our faith in the written world",
+  "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-28",
+  "title": "The AI race to where?",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Bakers bemoan impossible cake designs inspired by AI",
+  "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-28",
+  "title": "The good, the bad and the baffling uses of AI in journalism in 2026",
+  "url": "https://www.poynter.org/tech-tools/2026/best-worst-ai-uses-journalism-2026/",
+  "source": "Poynter",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-28",
   "title": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
   "url": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
   "source": "The Guardian",
@@ -2366,37 +2398,5 @@
   "source": "Nieman Lab",
   "note": "no frame detected",
   "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Newsrooms will choose open AI models that do less",
-  "url": "https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-09",
-  "title": "My inbox will be lousy with AI products I don’t want",
-  "url": "https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage · frame: hype, labor",
-  "depth": 2
- },
- {
-  "date": "2026-12-09",
-  "title": "To survive AI, newsrooms build community offline",
-  "url": "https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-09",
-  "title": "California continues to be a bright spot for local news",
-  "url": "https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
  }
 ]
