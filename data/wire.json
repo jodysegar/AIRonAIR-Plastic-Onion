@@ -1,6 +1,46 @@
 [
  {
   "date": "2026-12-28",
+  "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "source": "The Verge",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-28",
+  "title": "I’m ready to hand my inbox over to AI",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-28",
+  "title": "2026 was the year that AI changed security forever",
+  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+  "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Black Box: The Chatbots | Spirals | Episode 1",
+  "url": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
+  "source": "The Guardian",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-28",
   "title": "The year AI broke our faith in the written world",
   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
   "source": "The Verge",
@@ -2357,46 +2397,6 @@
   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
   "source": "Wired",
   "note": "frame: money",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-  "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-  "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Publishers will start seeing bots as customers",
-  "url": "https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/",
-  "source": "Nieman Lab",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "We’ll adapt to an audience that is unlearning how to read",
-  "url": "https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-09",
-  "title": "The future of data visualization is hand-drawn",
-  "url": "https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/",
-  "source": "Nieman Lab",
-  "note": "no frame detected",
   "depth": 1
  }
 ]
