@@ -3,7 +3,7 @@
  {"name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "all_ai": true},
  {"name": "Ars Technica", "url": "https://arstechnica.com/ai/feed/", "all_ai": true},
  {"name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "all_ai": true},
- {"name": "The Guardian", "url": "https://www.theguardian.com/technology/artificialintelligence/rss", "all_ai": true},
+ {"name": "The Guardian", "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss", "all_ai": true},
  {"name": "Wired", "url": "https://www.wired.com/feed/tag/ai/latest/rss", "all_ai": true},
  {"name": "Nieman Lab", "url": "https://www.niemanlab.org/feed/"},
  {"name": "Poynter", "url": "https://www.poynter.org/feed/"},
