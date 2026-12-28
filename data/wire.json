@@ -1,5 +1,45 @@
 [
  {
+  "date": "2026-12-28",
+  "title": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
+  "url": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
+  "source": "The Guardian",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+  "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+  "source": "The Guardian",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-27",
+  "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+  "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-27",
+  "title": "AI-generated words and images require human oversight | Letters",
+  "url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-27",
+  "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+  "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+  "source": "The Guardian",
+  "note": "frame: inevitability, doom",
+  "depth": 1
+ },
+ {
   "date": "2026-12-27",
   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
@@ -20,6 +60,38 @@
   "title": "It’s Official. I’m a Widget Guy Now",
   "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
   "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-26",
+  "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+  "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+  "source": "The Guardian",
+  "note": "frame: labor",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+  "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Western public opinion towards AI defined by distrust, survey finds",
+  "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+  "source": "The Guardian",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-26",
+  "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+  "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+  "source": "The Guardian",
   "note": "no frame detected",
   "depth": 1
  },
@@ -49,10 +121,66 @@
  },
  {
   "date": "2026-12-25",
+  "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+  "source": "The Guardian",
+  "note": "frame: hype",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-25",
+  "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
+  "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-25",
+  "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+  "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-25",
+  "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+  "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+  "source": "The Guardian",
+  "note": "frame: hype",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-25",
+  "title": "Experience: I turned myself into a human chatbot",
+  "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-25",
+  "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+  "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+  "source": "The Guardian",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-25",
   "title": "2026 was the year AI pace-quitting became a thing",
   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
   "source": "TechCrunch",
   "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-24",
+  "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+  "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+  "source": "The Guardian",
+  "note": "no frame detected",
   "depth": 1
  },
  {
@@ -2269,134 +2397,6 @@
   "url": "https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/",
   "source": "Nieman Lab",
   "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-09",
-  "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-  "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-  "source": "MIT Technology Review",
-  "note": "frame: doom",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Google is rolling out its Gemini AI agent for work",
-  "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-  "source": "The Verge",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-  "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-  "source": "TechCrunch",
-  "note": "frame: money",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-  "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-  "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-  "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-  "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-  "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
-  "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-  "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-  "source": "TechCrunch",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-  "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-  "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-  "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-08",
-  "title": "Shattered is a choice",
-  "url": "https://www.niemanlab.org/2026/12/shattered-is-a-choice/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage · frame: money",
   "depth": 2
  }
 ]
