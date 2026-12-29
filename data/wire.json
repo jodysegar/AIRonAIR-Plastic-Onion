@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-29",
+  "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+  "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+  "source": "The Guardian",
+  "note": "frame: labor",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
   "title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
   "url": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast",
   "source": "The Guardian",
@@ -2387,14 +2395,6 @@
   "date": "2026-12-09",
   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-  "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
   "source": "TechCrunch",
   "note": "no frame detected",
   "depth": 1
