@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-28",
+  "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "source": "TechCrunch",
+  "note": "frame: doom, labor",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-28",
+  "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-28",
   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
   "source": "The Verge",
@@ -2381,22 +2397,6 @@
   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
   "source": "TechCrunch",
   "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-  "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-  "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-  "source": "Wired",
-  "note": "frame: money",
   "depth": 1
  }
 ]
