@@ -1,6 +1,118 @@
 [
  {
   "date": "2026-12-29",
+  "title": "PlayStation has been training AI on your personal data for months",
+  "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Claude’s office suite is a logical step toward workplace slopification",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "A guide to Congress’ big plans for Big Tech",
+  "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+  "source": "The Verge",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+  "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "AI will get cheaper to use, and pricier to build, in 2027",
+  "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+  "source": "TechCrunch",
+  "note": "frame: money",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+  "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+  "source": "The Guardian",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+  "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+  "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+  "source": "The Guardian",
+  "note": "frame: hype",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Big tech backlash, and even more datacenters: predictions for 2027",
+  "url": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Black Box: The Chatbots | 14 Days | Episode 2",
+  "url": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+  "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Get Ready for AI in Your Brain",
+  "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-29",
+  "title": "AI promises to make writing easier. What might journalists lose?",
+  "url": "https://www.poynter.org/tech-tools/2026/what-journalists-lose-when-they-use-ai-to-write/",
+  "source": "Poynter",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-29",
   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
   "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
   "source": "The Guardian",
@@ -2286,117 +2398,5 @@
   "source": "Nieman Lab",
   "note": "coverage about coverage",
   "depth": 2
- },
- {
-  "date": "2026-12-10",
-  "title": "The backlash against AI slop is just getting started",
-  "url": "https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-10",
-  "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-  "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-  "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Nvidia just issued a slew of new warnings about problems with its business",
-  "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "The transition to post-quantum cryptography is urgent but confusing",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-  "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-  "source": "Ars Technica",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Former product chief at X launches trust infrastructure startup called Foil",
-  "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-  "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-  "source": "TechCrunch",
-  "note": "frame: money",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-  "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-  "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-  "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-  "source": "TechCrunch",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "AI’s Jevons paradox may be losing steam",
-  "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-09",
-  "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-  "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
  }
 ]
