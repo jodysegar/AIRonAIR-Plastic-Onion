@@ -1,6 +1,94 @@
 [
  {
   "date": "2026-12-30",
+  "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "The year AI hacked it all",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+  "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "How to get the AI pop-ups in your Google Docs to go away",
+  "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+  "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+  "source": "The Guardian",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Black Box: The Chatbots | Happy Accident | Episode 3",
+  "url": "https://www.theguardian.com/technology/video/2026/dec/30/black-box-the-chatbots-happy-accident-episode-3",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+  "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+  "source": "The Guardian",
+  "note": "frame: labor",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+  "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+  "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
   "title": "AI agents could be tasked with running disinformation drives, experts warn",
   "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
   "source": "The Guardian",
@@ -2309,94 +2397,6 @@
   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
   "source": "The Verge",
   "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "I wore Google’s trendy new AI glasses for a week",
-  "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-  "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-  "source": "Ars Technica",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-  "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-  "source": "Ars Technica",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-  "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Google engineer resigns over ‘reckless pace of AI development’",
-  "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Gemini in Chrome can now automatically apply saved AI skills",
-  "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Instinct brings its AI agent to Google Messages with RCS support",
-  "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-  "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-  "source": "TechCrunch",
-  "note": "frame: money",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-  "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-  "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-  "source": "TechCrunch",
-  "note": "frame: money",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-  "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-  "source": "Wired",
-  "note": "frame: labor",
   "depth": 1
  }
 ]
