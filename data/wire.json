@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-30",
+  "title": "AI agents could be tasked with running disinformation drives, experts warn",
+  "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+  "url": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
   "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
   "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
   "source": "The Guardian",
@@ -2381,22 +2397,6 @@
   "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
   "source": "Wired",
   "note": "frame: labor",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-  "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-  "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-  "source": "Wired",
-  "note": "no frame detected",
   "depth": 1
  }
 ]
