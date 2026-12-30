@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-30",
+  "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+  "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
+  "url": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast",
+  "source": "The Guardian",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-30",
   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
   "source": "TechCrunch",
@@ -2381,22 +2397,6 @@
   "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
   "source": "Wired",
   "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-  "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Another AI future is possible",
-  "url": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
-  "source": "Nieman Lab",
-  "note": "frame: doom",
   "depth": 1
  }
 ]
