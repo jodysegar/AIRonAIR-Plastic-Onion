@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-30",
+  "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+  "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+  "source": "The Guardian",
+  "note": "frame: labor",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-30",
   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
   "source": "The Verge",
@@ -2387,14 +2395,6 @@
   "date": "2026-12-10",
   "title": "Google’s new Gemini transcription models are built right into the app",
   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Meet the man who designed Anthropic’s wild corporate structure",
-  "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
   "source": "The Verge",
   "note": "no frame detected",
   "depth": 1
