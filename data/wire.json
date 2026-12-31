@@ -1,6 +1,30 @@
 [
  {
   "date": "2026-12-31",
+  "title": "2026’s biggest power play",
+  "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "source": "The Verge",
+  "note": "frame: money",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Black Box: The Chatbots | Life Raft | Episode 4",
+  "url": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
+  "source": "The Guardian",
+  "note": "coverage about coverage · frame: money",
+  "depth": 2
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+  "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-31",
   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
   "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
   "source": "Wired",
@@ -2372,30 +2396,6 @@
   "title": "Nvidia’s stock gives back its Huang bump entirely",
   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
   "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-11",
-  "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China",
-  "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-  "source": "Wired",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-  "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-  "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-  "source": "The Verge",
   "note": "no frame detected",
   "depth": 1
  }
