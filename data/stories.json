@@ -2848,7 +2848,7 @@
   "depth": 3,
   "date": "2026-12-31",
   "title": "Opinion: \"100 per cent\" on an AI detector doesn't mean 100 per cent likely. A prize scandal was reported as if it did",
-  "dek": "The number in the literary fraud story of the week measures how much of a text was flagged. It was printed as how sure the machine is. The detector's own documentation keeps those apart.",
+  "dek": "The number in the literary prize story of the week measures how much of a text was flagged. It was printed as how sure the machine is. The detector's own documentation keeps those apart.",
   "home": "A detector gave a prize-winning writer's stories a score of 100. One newspaper translated it as a likelihood. The tool's maker defines it as something else.",
   "rail": [
    [
