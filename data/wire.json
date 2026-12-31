@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+  "source": "The Guardian",
+  "note": "frame: realism",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-31",
+  "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+  "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+  "source": "The Guardian",
+  "note": "frame: doom",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
+  "url": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
+  "source": "The Guardian",
+  "note": "coverage about coverage",
+  "depth": 2
+ },
+ {
   "date": "2026-12-30",
   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
   "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
@@ -115,14 +139,6 @@
   "date": "2026-12-30",
   "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
   "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-  "source": "The Guardian",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-30",
-  "title": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
-  "url": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast",
   "source": "The Guardian",
   "note": "no frame detected",
   "depth": 1
@@ -288,14 +304,6 @@
   "depth": 1
  },
  {
-  "date": "2026-12-29",
-  "title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
-  "url": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast",
-  "source": "The Guardian",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
   "date": "2026-12-28",
   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -382,14 +390,6 @@
   "source": "Poynter",
   "note": "coverage about coverage",
   "depth": 2
- },
- {
-  "date": "2026-12-28",
-  "title": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
-  "url": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
-  "source": "The Guardian",
-  "note": "no frame detected",
-  "depth": 1
  },
  {
   "date": "2026-12-28",
