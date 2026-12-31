@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-31",
+  "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+  "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+  "source": "Wired",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-31",
   "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
   "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
   "source": "The Guardian",
@@ -2387,14 +2395,6 @@
   "date": "2026-12-10",
   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-10",
-  "title": "Google’s new Gemini transcription models are built right into the app",
-  "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
   "source": "The Verge",
   "note": "no frame detected",
   "depth": 1
