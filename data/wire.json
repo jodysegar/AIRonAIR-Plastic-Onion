@@ -1,5 +1,21 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+  "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+  "url": "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
   "date": "2026-12-31",
   "title": "AI is coming up with math that even experts find strange",
   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -2382,21 +2398,5 @@
   "source": "The Verge",
   "note": "frame: law",
   "depth": 1
- },
- {
-  "date": "2026-12-11",
-  "title": "After outcry, Chamberlain decides it doesn’t own your data",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-11",
-  "title": "A Collaborative Effort to Track Down Every Last ICE Detainee",
-  "url": "https://www.cjr.org/laurels-and-darts/collaborative-effort-track-down-every-last-ice-detainee-minnesota-metro-surge-naza-guardian-abraham-szor-gaza-documentary-genocide-israel-idf.php",
-  "source": "Columbia Journalism Review",
-  "note": "coverage about coverage",
-  "depth": 2
  }
 ]
