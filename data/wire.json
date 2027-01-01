@@ -1,6 +1,14 @@
 [
  {
   "date": "2027-01-01",
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
   "source": "The Verge",
@@ -2388,14 +2396,6 @@
   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
   "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-11",
-  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-  "source": "The Verge",
   "note": "no frame detected",
   "depth": 1
  }
