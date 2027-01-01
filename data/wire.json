@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-31",
+  "title": "AI is coming up with math that even experts find strange",
+  "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-31",
+  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "source": "TechCrunch",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2026-12-31",
   "title": "2026’s biggest power play",
   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
   "source": "The Verge",
@@ -2382,21 +2398,5 @@
   "source": "Columbia Journalism Review",
   "note": "coverage about coverage",
   "depth": 2
- },
- {
-  "date": "2026-12-11",
-  "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-  "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-11",
-  "title": "Nvidia’s stock gives back its Huang bump entirely",
-  "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
  }
 ]
