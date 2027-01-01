@@ -29,8 +29,9 @@ DISCLOSE = re.compile(r"\b(with the help of an AI|AI[- ]assisted|generated (by|w
 TAG = re.compile(r"<[^>]+>")
 # Section landing pages that some feeds emit as items (e.g. MIT Technology Review's "Research Reports"
 # or The Verge's year-in-review hub).
-# Also skips "| Ep 3 – podcast" items, the audio copy of an episode the feed already lists as video.
-NOT_STORY = re.compile(r"^(research reports?|sponsored|newsletters?|the verge['’]s \d{4} in review|.*\| ep \d+ [–-] podcast)$", re.I)
+# Also skips "| Ep 3 – podcast" items, the audio copy of an episode the feed already lists as video,
+# and "Best of 2026: ... – podcast" items, which are reruns of older episodes under a new date.
+NOT_STORY = re.compile(r"^(research reports?|sponsored|newsletters?|the verge['’]s \d{4} in review|.*\| ep \d+ [–-] podcast|best of \d{4}: .* [–-] podcast)$", re.I)
 # Shopping lists and gift guides that merely mention AI are not AI news.
 LISTICLE = re.compile(r"^\d+ best\b|\bgift guides?\b|\bbest .{0,40}\bto buy\b", re.I)
 
