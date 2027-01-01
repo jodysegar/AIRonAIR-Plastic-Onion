@@ -1,6 +1,86 @@
 [
  {
   "date": "2027-01-01",
+  "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Meet the new tech laws of 2027",
+  "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "source": "The Verge",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+  "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+  "source": "Ars Technica",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
+  "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+  "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
+  "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
+  "url": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Inside the lobbying war over the US AI laws",
+  "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
+  "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+  "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Black Box: The Chatbots | The Line | Episode 5",
+  "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
+  "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+  "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+  "source": "The Guardian",
+  "note": "frame: law",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
+  "title": "US school group that educates children using AI prepares to open London branch",
+  "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+  "source": "The Guardian",
+  "note": "no frame detected",
+  "depth": 1
+ },
+ {
+  "date": "2027-01-01",
   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
   "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
   "source": "The Guardian",
@@ -2317,78 +2397,6 @@
   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
   "source": "The Verge",
   "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-11",
-  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-  "source": "The Verge",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-11",
-  "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-  "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-  "source": "TechCrunch",
-  "note": "frame: law",
-  "depth": 1
- },
- {
-  "date": "2026-12-11",
-  "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-  "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-11",
-  "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-  "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-  "source": "TechCrunch",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-11",
-  "title": "Let’s stop waiting for good journalism to save journalism",
-  "url": "https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage · frame: doom, labor",
-  "depth": 2
- },
- {
-  "date": "2026-12-11",
-  "title": "The news industry will stop worrying and learn to love AI slop",
-  "url": "https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/",
-  "source": "Nieman Lab",
-  "note": "no frame detected",
-  "depth": 1
- },
- {
-  "date": "2026-12-11",
-  "title": "Small newsrooms will redefine what AI literacy means for them",
-  "url": "https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-11",
-  "title": "AI will make the best journalists even more essential",
-  "url": "https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/",
-  "source": "Nieman Lab",
-  "note": "coverage about coverage",
-  "depth": 2
- },
- {
-  "date": "2026-12-11",
-  "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-  "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-  "source": "The Verge",
-  "note": "frame: law",
   "depth": 1
  }
 ]
