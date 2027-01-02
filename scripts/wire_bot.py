@@ -34,6 +34,12 @@ TAG = re.compile(r"<[^>]+>")
 NOT_STORY = re.compile(r"^(research reports?|sponsored|newsletters?|the verge['’]s \d{4} in review|.*\| ep \d+ [–-] podcast|best of \d{4}: .* [–-] podcast)$", re.I)
 # Shopping lists and gift guides that merely mention AI are not AI news.
 LISTICLE = re.compile(r"^\d+ best\b|\bgift guides?\b|\bbest .{0,40}\bto buy\b", re.I)
+# Reader letters often mention AI only in passing (e.g. a letter about CT scans), so the title must name it.
+LETTER = re.compile(r"\|\s*(brief )?letters?$", re.I)
+
+
+def off_topic_letter(title):
+    return bool(LETTER.search(title)) and not AI.search(title)
 
 
 def text(el, *names):
@@ -88,7 +94,7 @@ def main():
         except Exception:
             old = []
     # Apply the skip rules to items saved before a rule existed, so a stale listicle drops out.
-    old = [w for w in old if not (NOT_STORY.match(w["title"]) or LISTICLE.search(w["title"]))]
+    old = [w for w in old if not (NOT_STORY.match(w["title"]) or LISTICLE.search(w["title"]) or off_topic_letter(w["title"]))]
     seen = {w["url"] for w in old}
     new, cutoff = [], datetime.now(timezone.utc) - timedelta(days=14)
     for feed in FEEDS:
@@ -101,7 +107,7 @@ def main():
         for it in items[:40]:
             title = " ".join(html.unescape(TAG.sub("", text(it, "title"))).split())  # some feeds double-encode, e.g. &#8217;
             link = text(it, "link")
-            if not title or not link or link in seen or NOT_STORY.match(title) or LISTICLE.search(title):
+            if not title or not link or link in seen or NOT_STORY.match(title) or LISTICLE.search(title) or off_topic_letter(title):
                 continue
             # Publishers sometimes re-slug a story after an edited headline; skip near-identical URLs.
             if any(difflib.SequenceMatcher(None, link, u).ratio() > 0.95 for u in seen):
